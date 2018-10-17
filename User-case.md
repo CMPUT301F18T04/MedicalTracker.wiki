@@ -5,8 +5,9 @@ The User Cases:
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.01.01|record problems|add button|press those text view|press "*" image|add button|
+|||
 |----:|-----|
-|Basic Flow|
+|Basic Flow|use method|
 1|login the accounts or sign up to register the account|
 2|it goes the main manual and press "+" image|
 3|it can input the title/ date/ brief description|
@@ -16,8 +17,7 @@ The User Cases:
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.01.02|maximum characters in title|text view|press those text view|press the text view|check if it is outweigh 30 characters|
-|----:|-----|
-|Basic Flow|
+|Basic Flow|use method|
 1|press the text view of title|
 2|input the message if it is outweigh 30 characters, it will show a over 30 characters|
 3|when your write, it will successful and when you fill all information, and your press add|
