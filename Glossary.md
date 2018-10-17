@@ -1,1 +1,1 @@
-Definition of special terminology in the application domain.
+* Definition of special terminology in the application domain.
