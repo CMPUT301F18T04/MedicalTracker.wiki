@@ -2,14 +2,8 @@
 ** User cases **
 
 **Task Basics**
-
-{| class = "wikitable sortable collsible"
-! Case name 
-! Case number
-! Purpose
-! Basic Flows
-|- 
-| Task Basics     ||    US 01.01.01     ||  to record the patient problem  ||  1. it has title text view you can put the title in it in patients add record manual. 
+# Case name  , # Case number  ,   # Purpose  ,  # Basic Flows 
+ Task Basics     ||    US 01.01.01     ||  to record the patient problem  ||  1. it has title text view you can put the title in it in patients add record manual. 
 |-
 |                 ||                    ||                                 ||  2. when you touch the text view, you can choose the date that your want to put it by using dialog in patients add record manual. 
 |-
