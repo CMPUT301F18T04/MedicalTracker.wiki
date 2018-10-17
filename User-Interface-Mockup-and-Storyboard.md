@@ -1,1 +1,1 @@
-Layout of the main user interface and major dialogs, with comments describing the important elements.
+This page shows the layout of the main user interface and major dialogs, with comments describing the important elements.
