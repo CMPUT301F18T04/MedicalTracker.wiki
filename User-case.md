@@ -1,7 +1,7 @@
 The User Cases: 
 
 ##### Task Bases
-|||
+|||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.01.01|record problems|add button|press those text view|press "*" image|add button|
@@ -12,7 +12,7 @@ The User Cases:
 3|it can input the title/ date/ brief description|
 4|successful press add button|
 
-|||
+|||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.01.02|maximum characters in title|text view|press those text view|press the text view|check if it is outweigh 30 characters|
@@ -23,7 +23,7 @@ The User Cases:
 3|when your write, it will successful and when you fill all information, and your press add|
 4|if your press add button all the information will stored|
 
-|||
+|||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.01.03|maximum characters in description|multiple text view|press those text view|press the text view|check if it is outweigh 300 characters|
@@ -34,7 +34,7 @@ The User Cases:
 3|when your write, it will successful and when you fill all information, and your press add|
 4|if your press add button all the information will stored|
 
-|||
+|||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.02.01|view the list|text list|login or finished sign up|"+"|
@@ -44,7 +44,7 @@ The User Cases:
 2|you can go to the main manual, it has a text list history for patients|
 3|you press the one history. it will show the view a list of patients problems, with their titles, dates, and number of records in other page.|
 
-|||
+|||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.03.01|edit details|"+"|history in main manual|add button|
@@ -54,7 +54,7 @@ The User Cases:
 2|in this page add the new detail in it|
 3|when your finished, you press apply|
 
-|||
+|||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.04.01|delete problem|"+"|history manual|press delete button|
@@ -64,7 +64,7 @@ The User Cases:
 2|you can delete the problems|
 3|you only need to press the delete.|
 
-|||
+|||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.05.01|record photo/location/comments|confirm button|add button|confirm button|
