@@ -1,7 +1,7 @@
 The User Cases: 
 *the first table is to describe the task.
 *the second table tells how to use it
-##### Task Bases
+# Task Bases
 
 * As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
 
@@ -193,12 +193,12 @@ The User Cases:
 |||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
-|Record Details|US 02.05.01|add title and comment||||
+|Record Details|US 02.05.01|add title and comment|"+"|main manual "+"|apply button|
 
 |||
 |----:|-----|
 |Basic Flow|use method|
-1||
+1|when you login|
 2||
 3||
 4||
@@ -339,6 +339,7 @@ The User Cases:
 4|when you decided, you can press apply button|
 
 * As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+
 |||||
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
