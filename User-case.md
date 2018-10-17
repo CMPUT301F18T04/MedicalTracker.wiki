@@ -5,6 +5,7 @@ The User Cases:
 |----:|----:|----:|-----|
 |Use Case Name|User number|Purpose|Trigger|Precondition|Postcondition|	
 |Task Bases|US 01.01.01|record problems|add button|press those text view|press "*" image|add button|
+
 |||
 |----:|-----|
 |Basic Flow|use method|
