@@ -2,6 +2,19 @@
 test 
 
 **4. Searching**
+| Type  |  Description |
+|---|:----------:|
+| ID  |   |
+| Name  |   |
+| Description  |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
 
 
 
