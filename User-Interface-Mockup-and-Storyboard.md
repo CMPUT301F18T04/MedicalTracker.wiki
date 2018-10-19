@@ -1,4 +1,4 @@
 # User Interface Mockup
-![](https://github.com/CMPUT301F18T04/MedicalTracker/blob/master/doc/MockUp.png)
+![](https://github.com/CMPUT301F18T04/MedicalTracker/blob/master/doc/UserInterface.svg)
 
 # Storyboard
