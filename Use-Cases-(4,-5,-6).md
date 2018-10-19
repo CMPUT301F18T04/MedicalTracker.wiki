@@ -7,7 +7,7 @@
 <br/>
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
 
-| Type  |  Description |
+|        |      |
 |:-------|:------------|
 | ID  | 04.01.01  | 
 | Purpose  | Search records based on keywords  |
@@ -20,7 +20,7 @@
 <br/>
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 
-| Type  |  Description |
+|        |      |
 |:-------|:------------|
 | ID  | 04.02.01 |
 | Purpose   | Search records based on geo-location |
@@ -33,7 +33,7 @@
 <br/>
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
-| Type  |  Description |
+|        |      |
 |:-------|:------------|
 | ID  | 04.02.01 |
 | Purpose  | Search records based on body-location |
@@ -49,7 +49,7 @@
 <br/>
 * As a care provider, I want to view a list of patients I am assigned to.
 
-| Type  |  Description |
+|        |      |
 |:-------|:------------|
 | ID  | 06.01.01  |
 | Purpose   |View patients   |
@@ -65,7 +65,7 @@
 <br/>
 * As a care provider, I want to add patients that I am assigned to.
 
-| Type  |  Description |
+|        |      |
 |:-------|:------------|
 | ID  | 07.01.01   |
 | Purpose   | Add patients  |
@@ -78,7 +78,7 @@
 <br/>
 * As a care provider, I want to want to browse my patients problems.
 
-| Type  |  Description |
+|        |      |
 |:-------|:------------|
 | ID  | 07.01.01  |
 | Purpose   | Browse problems  |
@@ -91,7 +91,7 @@
 <br/>
 * As a care provider, I want to add comment records to my patients' problems
 
-| Type  |  Description |
+|        |      |
 |:-------|:------------|
 | ID  | 07.01.01  |
 | Purpose   | Add comments  |
