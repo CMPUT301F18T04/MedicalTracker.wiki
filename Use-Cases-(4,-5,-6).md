@@ -1,5 +1,7 @@
 * This page is for describing (using detailed textual use cases) the tasks for using the application.
-
+* This page presents use case 4 through 6.
+<br/>
+<br/>
 
 **4. Searching**
 
@@ -32,35 +34,54 @@
 |Use Story| US 04.02.01 |
 |Trigger|     |
 |Basic Flow|  1. The user chooses body-location for searching <br/>    2. The User presses the search button  <br/> 3. Screen returns a list of all records/problems near that body-location|
-
-
+<br/>
+<br/>
 
 **5. Patient Assigned**
 
 | Type  |  Description |
-|-------|:------------:|
-| ID  |   |
-| Name  |   |
-| Actor(s)|   |
-| Description  |   |
-|Use Story|     |
+|:-------|:------------|
+| ID  | 5.1  |
+| Name  |View patients   |
+| Actor(s)| Care provider  |
+| Description  | The user can view the list of patients assigned <br/> to him/her.  |
+|Use Story| 06.01.01    |
 |Trigger|     |
-|Basic Flow|    |
-
-
-
+|Basic Flow| The list view of patients will displayed on the main page <br/> for care providers |
+<br/>
+<br/>
 
 **6. Care Provider**
 
 | Type  |  Description |
-|-------|:------------:|
-| ID  |   |
-| Name  |   |
-| Actor(s)|   |
-| Description  |   |
-|Use Story|     |
+|:-------|:------------|
+| ID  | 6.1  |
+| Name  | Add patients  |
+| Actor(s)| Care provider  |
+| Description  | The user can add patients assigned to him/her. |
+|Use Story| 07.01.01    |
 |Trigger|     |
-|Basic Flow|    |
+|Basic Flow|1. The user can click the "+" button on the top right corner to add patients <br/> 2. The click takes the use to another activity <br/> 3. The use can then select from a list of available patients |
+
+| Type  |  Description |
+|:-------|:------------|
+| ID  | 6.2  |
+| Name  | Browse problems  |
+| Actor(s)| Care provider  |
+| Description  | The user can browse all of patients' problems. |
+|Use Story| 07.01.01    |
+|Trigger|     |
+|Basic Flow| 1. The user clicks on a patient's name <br/> 2. The click takes the user to another activity <br/> 3. The new activity displays a list of the selected patient's records/problems |
+
+| Type  |  Description |
+|:-------|:------------|
+| ID  | 6.3  |
+| Name  | Add comments  |
+| Actor(s)| Care provider  |
+| Description  | The user can add comments to records of his/her patient. |
+|Use Story| 07.01.01  |
+|Trigger|     |
+|Basic Flow| 1. The user clicks on a patient's name <br/> 2. The click takes the user to another activity <br/> 3. The new activity displays a list of the selected patient's records/problems <br/> 4. The user then clicks on a record/problem <br/> 5. The click takes the user to the detailed record page <br/> 6. The user clicks add comment button to add comments |
 
 
 
