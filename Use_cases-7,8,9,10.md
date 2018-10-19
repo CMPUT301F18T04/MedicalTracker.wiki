@@ -1,0 +1,132 @@
+* This page is for describing (using detailed textual use cases) the tasks for using the application.
+* This page presents use case 7 through 10.
+<br/>
+<br/>
+
+**7. Offline behavior**
+
+| Type  |  Description |
+|:-------|:------------|
+| ID  | 7.1 |
+| Name  | View patients assigned to  |
+| Actor(s)| Care provider |
+| Description  | Care providers can view patients he/she is assigned to      |
+|Use Story| US 08.01.01 |
+|Trigger|     |
+|Basic Flow|  1. User clicks login button <br/>    2. A list of patients is shown |
+
+**8. Photographs**
+
+| Type  |  Description |
+|:-------|:------------|
+| ID  | 8.1 |
+| Name  | Attach photographs to a record |
+| Actor(s)| Patient |
+| Description  | Patient can optionally add one or more photographs to a record of his/her |
+|Use Story| US 09.01.01 |
+|Trigger|     |
+|Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edit button on the record details page <br/> 3. User presses addPhoto button to open camera <br/> 4. User presses shot button to take a picture <br/> 5. User presses confirm button in preview page to save the photograph and jump to <br/> record detail activity or presses cancel button in preview page to open the camera again |
+
+| Type  |  Description |
+|:-------|:------------|
+| ID  | 8.2 |
+| Name  | The maximum number of photographs to a record |
+| Actor(s)| care provider |
+| Description  |  Patient can add at least 10 photographs to one record |
+|Use Story| US 09.01.02 |
+|Trigger|     |
+|Basic Flow|  1. In the record detail page, remind the user that how many more photographs she/he can added  <br/> 2. If the number of photographs of the record is equal to the limitation, remind the user to <br/> delete photos before he/she added photos |
+
+| Type | Description |
+|:-------|:------------|
+| ID | 8.3 |
+| Name | View attached photographs |
+|Actor(s)| Care provider or patient |
+| Description | Care provider or patient can view any photograph for a record |
+|Use Story| US 09.02.01 |
+|Trigger|   |
+|Basic Flow| 1.User presses on a specific record <br/>2. The record details are shown and User presses on the thumbnail of photographs <br/> 3. All photographs of the record are shown |
+
+| Type | Description |
+|:-------|:------------|
+| ID | 8.4 |
+| Name | Photograph size constraint |
+|Actor(s)| Sys admin |
+| Description | Sys admin restricts photograph size to be under 65536 bytes |
+|Use Story| US 09.03.01 |
+|Trigger|   |
+|Basic Flow| 1.User presses confirm button in preview page <br/>2. The app checks if the photograph's size is over <br/> 65536 bytes and if so, adjust the size of the preview page |
+
+**9. Geolocation and Maps**
+
+| Type | Description |
+|:-------|:------------|
+| ID | 9.1 |
+| Name | Specify geo locations |
+|Actor(s)| Patient |
+| Description | Patient can specify the geolocation of a record |
+|Use Story| US 10.01.01 |
+|Trigger|   |
+|Basic Flow| 1. User presses GPS location button in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geolocation on the map <br/> 4. User presses the confirm button to add the geolocation |
+
+| Type | Description |
+|:-------|:------------|
+| ID | 9.2 |
+| Name | View geolocations |
+|Actor(s)| Care provider and patient |
+| Description | A care provider or patient can view the geolocation of a record |
+|Use Story| US 10.02.01 |
+|Trigger|   |
+|Basic Flow| 1. User presses geolocation button on record detail page <br/> 2. App displays the geolocation on a map |
+
+| Type | Description |
+|:-------|:------------|
+| ID | 9.3 |
+| Name | View all geolocations |
+|Actor(s)| Care provider and patient |
+| Description | A care provider or patient can view all geolocations of records |
+|Use Story| US 10.03.01 |
+|Trigger|   |
+|Basic Flow| 1. User click a view_all_locations button on the map <br/> 2. App displays all geolocations of records on the map |
+
+**10. Body_locations**
+
+| Type | Description |
+|:-------|:------------|
+| ID | 10.1 |
+| Name |  |
+|Actor(s)| Care provider and patient |
+| Description | A care provider or patient can view all geolocations of records |
+|Use Story| US 11.01.01 |
+|Trigger|   |
+|Basic Flow| 1. User click a view_all_locations button on the map <br/> 2. App displays all geolocations of records on the map |
+
+| Type | Description |
+|:-------|:------------|
+| ID | 10.2 |
+| Name |  |
+|Actor(s)|  |
+| Description |  |
+|Use Story| US 11.02.01 |
+|Trigger|   |
+|Basic Flow|  |
+
+| Type | Description |
+|:-------|:------------|
+| ID | 10.3 |
+| Name |  |
+|Actor(s)|  |
+| Description |  |
+|Use Story| US 11.03.01 |
+|Trigger|   |
+|Basic Flow|  |
+
+| Type | Description |
+|:-------|:------------|
+| ID | 10.4 |
+| Name |  |
+|Actor(s)|  |
+| Description |  |
+|Use Story| US 11.04.01 |
+|Trigger|   |
+|Basic Flow|  |
