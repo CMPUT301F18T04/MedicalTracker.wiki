@@ -1,16 +1,16 @@
 * This page is for describing (using detailed textual use cases) the tasks for using the application.
-* This page presents use case 4 through 6.
+* This page presents use case for Searching, Patients assigned and Care provider.
 <br/>
 <br/>
 
-**4. Searching**
+**Searching**
 <br/>
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
 
 | Type  |  Description |
 |:-------|:------------|
-| ID  | 4.1 |
-| Name  | Search records based on keywords  |
+| ID  | 04.01.01  | 
+| Purpose  | Search records based on keywords  |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can use keywords to search <br/> through all records |
 |Use Story| US 04.01.01 |
@@ -22,8 +22,8 @@
 
 | Type  |  Description |
 |:-------|:------------|
-| ID  | 4.2 |
-| Name  | Search records based on geo-location |
+| ID  | 04.02.01 |
+| Purpose   | Search records based on geo-location |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can geo-location to search <br/> through all records |
 |Use Story| US 04.02.01 |
@@ -35,8 +35,8 @@
 
 | Type  |  Description |
 |:-------|:------------|
-| ID  | 4.3 |
-| Name  | Search records based on body-location |
+| ID  | 04.02.01 |
+| Purpose  | Search records based on body-location |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can Geo-location to search <br/> through all records |
 |Use Story| US 04.02.01 |
@@ -45,14 +45,14 @@
 <br/>
 <br/>
 
-**5. Patient Assigned**
+**Patient Assigned**
 <br/>
 * As a care provider, I want to view a list of patients I am assigned to.
 
 | Type  |  Description |
 |:-------|:------------|
-| ID  | 5.1  |
-| Name  |View patients   |
+| ID  | 06.01.01  |
+| Purpose   |View patients   |
 | Actor(s)| Care provider  |
 | Description  | The user can view the list of patients assigned <br/> to him/her.  |
 |Use Story| 06.01.01    |
@@ -61,14 +61,14 @@
 <br/>
 <br/>
 
-**6. Care Provider**
+**Care Provider**
 <br/>
 * As a care provider, I want to add patients that I am assigned to.
 
 | Type  |  Description |
 |:-------|:------------|
-| ID  | 6.1  |
-| Name  | Add patients  |
+| ID  | 07.01.01   |
+| Purpose   | Add patients  |
 | Actor(s)| Care provider  |
 | Description  | The user can add patients assigned to him/her. |
 |Use Story| 07.01.01    |
@@ -80,8 +80,8 @@
 
 | Type  |  Description |
 |:-------|:------------|
-| ID  | 6.2  |
-| Name  | Browse problems  |
+| ID  | 07.01.01  |
+| Purpose   | Browse problems  |
 | Actor(s)| Care provider  |
 | Description  | The user can browse all of patients' problems. |
 |Use Story| 07.01.01    |
@@ -93,14 +93,15 @@
 
 | Type  |  Description |
 |:-------|:------------|
-| ID  | 6.3  |
-| Name  | Add comments  |
+| ID  | 07.01.01  |
+| Purpose   | Add comments  |
 | Actor(s)| Care provider  |
 | Description  | The user can add comments to records of his/her patient. |
 |Use Story| 07.01.01  |
 |Trigger| 1. Patients'name click  <br/> 2. Record/Problem click   |
 |Basic Flow| 1. The user clicks on a patient's name <br/> 2. The click takes the user to another activity <br/> 3. The new activity displays a list of the selected patient's records/problems <br/> 4. The user then clicks on a record/problem <br/> 5. The click takes the user to the detailed record page <br/> 6. The user clicks add comment button to add comments |
-
+<br/>
+<br/>
 
 
 
