@@ -3,13 +3,13 @@
 <br/>
 <br/>
 
-**Searching**
+**4. Searching**
 <br/>
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
 
 |        |      |
 |:-------|:------------|
-| ID  | 04.01.01  | 
+| ID  | 4.1  | 
 | Purpose  | Search records based on keywords  |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can use keywords to search <br/> through all records |
@@ -24,7 +24,7 @@
 
 |        |      |
 |:-------|:------------|
-| ID  | 04.02.01 |
+| ID  | 4.2 |
 | Purpose   | Search records based on geo-location |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can geo-location to search <br/> through all records |
@@ -39,7 +39,7 @@
 
 |        |      |
 |:-------|:------------|
-| ID  | 04.02.01 |
+| ID  | 4.3 |
 | Purpose  | Search records based on body-location |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can Geo-location to search <br/> through all records |
@@ -51,13 +51,13 @@
 <br/>
 <br/>
 
-**Patient Assigned**
+**5. Patient Assigned**
 <br/>
 * As a care provider, I want to view a list of patients I am assigned to.
 
 |        |      |
 |:-------|:------------|
-| ID  | 06.01.01  |
+| ID  | 5.1  |
 | Purpose   |View patients   |
 | Actor(s)| Care provider  |
 | Description  | The user can view the list of patients assigned <br/> to him/her.  |
@@ -69,13 +69,13 @@
 <br/>
 <br/>
 
-**Care Provider**
+**6. Care Provider**
 <br/>
 * As a care provider, I want to add patients that I am assigned to.
 
 |        |      |
 |:-------|:------------|
-| ID  | 07.01.01   |
+| ID  |6.1   |
 | Purpose   | Add patients  |
 | Actor(s)| Care provider  |
 | Description  | The user can add patients assigned to him/her. |
@@ -90,7 +90,7 @@
 
 |        |      |
 |:-------|:------------|
-| ID  | 07.01.01  |
+| ID  | 6.2  |
 | Purpose   | Browse problems  |
 | Actor(s)| Care provider  |
 | Description  | The user can browse all of patients' problems. |
@@ -105,7 +105,7 @@
 
 |        |      |
 |:-------|:------------|
-| ID  | 07.01.01  |
+| ID  | 6.3  |
 | Purpose   | Add comments  |
 | Actor(s)| Care provider  |
 | Description  | The user can add comments to records of his/her patient. |
