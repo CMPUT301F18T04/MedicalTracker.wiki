@@ -64,6 +64,13 @@ Project Part 1 has been completed Oct.12
 # Project 4 -- Half-Way Prototype
 
 ## Nov.3   Project 4 first meeting
+1. Address the feedback of project 3 from TA
+2. Discuss the code bases of the prototype
+3. Discuss the codes testing and test cases
+4. Discuss the object-oriented design
 
+## Nov.4
+
+## Nov.19
 
 ## Nov.20  Project 4 Finish and Due
