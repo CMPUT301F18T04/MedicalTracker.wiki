@@ -30,15 +30,25 @@ Project Part 1 has been completed Oct.12
 2. Finish the user storyboard.
 3. Add the glossary and information resources to Wiki.
 4. Review the Wiki page and final checking.
+5. Finish individual Peer Review Form
 
 ## Oct.22 Project 2 Finish and Due
 
 # Project 3
 
 ## Oct.24 Project 3 first meeting
-1. 
-2. 
-3. 
+1. Discuss the feedback on project 2 from TA
+2. Discuss the UML diagram
+3. Delivery all tasks
+
+## Oct.27 Project 3 second meeting
+1. Discuss the document about the initial object-oriented analysis
+2. Review the UML diagram
+3. Discuss the unit tests for model classes
+
+## Nov.1 
+1. Add documentation and UML diagrams to Wiki
+
 ## Nov.2 Project 3 Finish and Due
 
 # Project 4
