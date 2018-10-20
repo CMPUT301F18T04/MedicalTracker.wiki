@@ -25,8 +25,8 @@ Project Part 1 has been completed Oct.12
 
 ## Oct.21
 1. Finish the final version of the release plan.
-2. Finish the glossary and information resources to Wiki.
-3. Finish the user storyboard.
+2. Finish the user storyboard.
+3. Add the glossary and information resources to Wiki.
 
 ## Oct.22 Project 2 Finish and Due
 
