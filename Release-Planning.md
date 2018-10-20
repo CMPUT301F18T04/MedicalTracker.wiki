@@ -11,12 +11,14 @@ Project Part 1 has been completed Oct.12
 
 ## Oct.17 Project 2 second meeting
 1. Finish the discuss of the user interface.
-2. Discuss the use cases.
-3. Add user case to Wiki
+2. Add the first part of the user interface to Wiki.
+3. Discuss the use cases.
+4. Add user case to Wiki
 
 ## Oct.19
 1. Continue discussing the use cases and user story.
 2. Finish User interfaces.
+3. Add the last part of the user interface to Wiki.
 
 ## Oct.20
 1. Finish the first draft of the release plan.
@@ -27,6 +29,7 @@ Project Part 1 has been completed Oct.12
 1. Finish the final version of the release plan.
 2. Finish the user storyboard.
 3. Add the glossary and information resources to Wiki.
+4. Review the Wiki page and final checking.
 
 ## Oct.22 Project 2 Finish and Due
 
