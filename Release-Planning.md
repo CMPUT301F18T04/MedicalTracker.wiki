@@ -11,11 +11,11 @@ Project Part 1 has been completed Oct.12
 
 ## Oct.17 Project 2 second meeting
 1. Finish the discuss of the user interface.
-2. Discuss the user cases.
+2. Discuss the use cases.
 3. Add user case to Wiki
 
 ## Oct.19
-1. Continue discussing the user cases and user story.
+1. Continue discussing the use cases and user story.
 2. User interfaces finish.
 
 ## Oct.20
@@ -29,3 +29,13 @@ Project Part 1 has been completed Oct.12
 3. 
 
 ## Oct.22 Project 2 Finish and Due
+
+# Project 3
+
+## Oct.24 Project 3 first meeting
+
+
+
+
+
+## Nov.2 Project 3 Finish and Due
