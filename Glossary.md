@@ -8,4 +8,4 @@
 | Doctor  | Same meaning with Care providers.      |
 |GPS Location| Geographic location that used to record for a record. |
 |Body Location| A location that points to a specific body.    |
-|Main Page| The first page after login.    |
+|Main Page| The first page after login. The page contains navigation of other pages.    |
