@@ -5,4 +5,4 @@ Everyone joins this organization.
 | Team Member  | Contributions  |
 |:-------|:------------|
 | Jingyuan Ma  | Finished User Interface MockUp. |
-|Devin Dai|Finished Use Case (4, 5, 6)|
+|Devin Dai|Finished Use Case(4, 5, 6)|
