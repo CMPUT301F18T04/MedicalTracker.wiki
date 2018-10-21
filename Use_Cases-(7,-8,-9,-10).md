@@ -94,39 +94,39 @@
 | Type | Description |
 |:-------|:------------|
 | ID | 10.1 |
-| Name |  |
-|Actor(s)| Care provider and patient |
-| Description | A care provider or patient can view all geolocations of records |
+| Name | Upload body location photos |
+|Actor(s)| Patient |
+| Description | A patient can upload at least two body location photos for each record |
 |Use Story| US 11.01.01 |
 |Trigger|   |
-|Basic Flow| 1. User click a view_all_locations button on the map <br/> 2. App displays all geolocations of records on the map |
+|Basic Flow| 1. User presses body location area to enable camera <br/> 2. User takes photos <br/> 3. User choose a body location photo and indicate a point location |
 
 | Type | Description |
 |:-------|:------------|
 | ID | 10.2 |
-| Name |  |
-|Actor(s)|  |
-| Description |  |
+| Name | Body location references |
+|Actor(s)| Patient |
+| Description |As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo |
 |Use Story| US 11.02.01 |
 |Trigger|   |
-|Basic Flow|  |
+|Basic Flow| 1. When user add a new record, he/she is required to add body location photos |
 
 | Type | Description |
 |:-------|:------------|
 | ID | 10.3 |
-| Name |  |
-|Actor(s)|  |
-| Description |  |
+| Name | Number of body locations |
+|Actor(s)| Patient |
+| Description | As a patient, I should be able to have at least 2 body location pictures |
 |Use Story| US 11.03.01 |
-|Trigger|   |
-|Basic Flow|  |
+|Trigger|  |
+|Basic Flow| 1. User should be able to add 2+ body location photos for each record |
 
 | Type | Description |
 |:-------|:------------|
 | ID | 10.4 |
-| Name |  |
-|Actor(s)|  |
-| Description |  |
+| Name | View body location photos |
+|Actor(s)| Patient |
+| Description | As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture |
 |Use Story| US 11.04.01 |
 |Trigger|   |
-|Basic Flow|  |
+|Basic Flow| 1. User presses body location photos photos in record detail page <br/> 2. App displays the body location photos with a clear indicator of a point |
