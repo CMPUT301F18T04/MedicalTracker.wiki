@@ -85,6 +85,12 @@ Project Part 1 has been completed Oct.12
 
 ## Nov.12
 
+
+## Nov.18
+1. First JavaDoc generated and uploaded
+2. Attempts to fix dependency issues
+3. Small fixes to the code
+
 ## Nov.19
 1. UML update and upload
 2. Reuse Statements update
