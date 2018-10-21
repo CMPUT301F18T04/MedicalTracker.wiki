@@ -1,8 +1,8 @@
 * Definition of special terminology in the application domain.
 
-| Type  |  Description |
+| Name  |  Description |
 |:-------|:------------|
-| ID  | 7.1 |
+| UserName  | Unique name for a user. It can be used to login or navigate to a information page. |
 | Name  | View patients assigned to  |
 | Actor(s)| Care provider |
 | Description  | Care providers can view patients he/she is assigned to      |
