@@ -18,6 +18,6 @@
 * [Release planning](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Glossary)
 * [Information Sources](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Information-Sources)
-
+* [License](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/License)
 <br/>
 <br/>
