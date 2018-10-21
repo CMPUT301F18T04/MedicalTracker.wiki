@@ -65,9 +65,9 @@ Project Part 1 has been completed Oct.12
 
 ## Nov.3   Project 4 first meeting
 1. Address the feedback of project 3 from TA
-2. Discuss the code bases of the prototype
-3. Discuss the codes testing and test cases
-4. Discuss the object-oriented design
+2. Discuss the codes testing and test cases
+3. Discuss the object-oriented design
+4. Delivery all tasks
 
 ## Nov.4
 | # | Title | User Story | Finish Date | Status |
@@ -92,9 +92,10 @@ Project Part 1 has been completed Oct.12
 |04| Body-locations | 11.01.01 ~  11.04.01| Nov.17|<ul><li>- [ ] Finish|
 
 ## Nov.18
-1. First JavaDoc generated and uploaded
-2. Attempts to fix dependency issues
-3. Small fixes to the code
+1. First JavaDoc generated and upload
+2. Code Documentation amendment
+3. Test Cases finish
+4. Object-Oriented Design upload
 
 ## Nov.19
 1. UML update and upload
