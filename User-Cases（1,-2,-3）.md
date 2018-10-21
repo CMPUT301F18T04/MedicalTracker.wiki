@@ -292,7 +292,7 @@
 | Purpose  | retrieve information |
 | Actor(s)| patients, care provider |
 | Description  | people can retrieve their information in any time. |
-|Use Story| US 02.09.01 |
+|Use Story| US 03.03.01 |
 |Trigger| profile |
 |Precondition| retrieve information |
 |Postcondition| confirm button |
