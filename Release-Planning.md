@@ -70,7 +70,22 @@ Project Part 1 has been completed Oct.12
 4. Discuss the object-oriented design
 
 ## Nov.4
+| # | Title | Solution | Difficulty | Tag |
+|---|:-----:| -------- |:----------:|:---:|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
+## Nov.17
+| # | Title | Solution | Difficulty | Tag |
+|---|:-----:| -------- |:----------:|:---:|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
+## Nov.18
 
 ## Nov.19
-
+1. UML update and upload
+2. Reuse Statements update
+3. Release Planning update
+4. Small fixes to the code
 ## Nov.20  Project 4 Finish and Due
