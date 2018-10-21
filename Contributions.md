@@ -1,6 +1,6 @@
 # Member Contributions
 ## Project Part 1
-Finished already.
+Everyone joins this organization.
 ## Project Part 2
 | Team Member  | Contributions  |
 |:-------|:------------|
