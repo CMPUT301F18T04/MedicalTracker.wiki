@@ -70,18 +70,20 @@ Project Part 1 has been completed Oct.12
 4. Discuss the object-oriented design
 
 ## Nov.4
-| # | Title | Solution | Difficulty | Tag |
-|---|:-----:| -------- |:----------:|:---:|
-|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
-|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
-|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
-## Nov.17
-| # | Title | Solution | Difficulty | Tag |
-|---|:-----:| -------- |:----------:|:---:|
-|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
-|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
-|03| User Profile | 03.01.01 ~  03.03.01| Nov.13|<ul><li>- [ ] Finish|
-## Nov.18
+| # | Title | User Story | Date | Status |
+|---|:-----:| :--------: |:----------:|:---:|
+|01| Task Basics | 01.01.01 ~  01.05.01| Nov.5|<ul><li>- [ ] Finish|
+|02| Record Details | 02.01.01 ~  02.10.01| Nov.6|<ul><li>- [ ] Finish|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.7|<ul><li>- [ ] Finish|
+
+## Nov.8
+| # | Title | User Story | Date | Status |
+|---|:-----:| :--------: |:----------:|:---:|
+|01| Searching | 04.01.01 ~  04.02.01| Nov.9|<ul><li>- [ ] Finish|
+|02| Patient Assigned | 06.01.01| Nov.10|<ul><li>- [ ] Finish|
+|03| Care Provider | 07.01.01 ~  07.01.03| Nov.11|<ul><li>- [ ] Finish|
+
+## Nov.12
 
 ## Nov.19
 1. UML update and upload
