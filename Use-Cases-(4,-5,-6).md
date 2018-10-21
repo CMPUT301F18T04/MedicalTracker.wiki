@@ -94,7 +94,7 @@
 | Purpose   | Browse problems  |
 | Actor(s)| Care provider  |
 | Description  | The user can browse all of patients' problems. |
-|Use Story| 07.01.01    |
+|Use Story| 07.01.02    |
 |Trigger| Patients'name click  |
 |Precondition| The use is a care provider  |
 |Postcondition| None |
@@ -109,7 +109,7 @@
 | Purpose   | Add comments  |
 | Actor(s)| Care provider  |
 | Description  | The user can add comments to records of his/her patient. |
-|Use Story| 07.01.01  |
+|Use Story| 07.01.03  |
 |Trigger| 1. Patients'name click  <br/> 2. Record/Problem click   |
 |Precondition| The use is a care provider   |
 |Postcondition| The App stores the updated comments from user |
