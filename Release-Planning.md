@@ -73,23 +73,23 @@ Project Part 1 has been completed Oct.12
 | # | Title | User Story | Finish Date | Status |
 |---|:-----:| :--------: |:----------:|:---:|
 |01| Task Basics | 01.01.01 ~  01.05.01| Nov.5|<ul><li>- [ ] Finish|
-|02| Record Details | 02.01.01 ~  02.10.01| Nov.6|<ul><li>- [ ] Finish|
-|03| User Profile | 03.01.01 ~  03.03.01| Nov.7|<ul><li>- [ ] Finish|
+|02| Record Details | 02.01.01 ~  02.10.01| Nov.7|<ul><li>- [ ] Finish|
+|03| User Profile | 03.01.01 ~  03.03.01| Nov.8|<ul><li>- [ ] Finish|
 
-## Nov.8
+## Nov.9
 | # | Title | User Story | Finish Date | Status |
 |---|:-----:| :--------: |:----------:|:---:|
-|01| Searching | 04.01.01 ~  04.02.01| Nov.9|<ul><li>- [ ] Finish|
-|02| Patient Assigned | 06.01.01| Nov.10|<ul><li>- [ ] Finish|
-|03| Care Provider | 07.01.01 ~  07.01.03| Nov.11|<ul><li>- [ ] Finish|
+|01| Searching | 04.01.01 ~  04.02.01| Nov.10|<ul><li>- [ ] Finish|
+|02| Patient Assigned | 06.01.01| Nov.11|<ul><li>- [ ] Finish|
+|03| Care Provider | 07.01.01 ~  07.01.03| Nov.12|<ul><li>- [ ] Finish|
 
-## Nov.12
+## Nov.13
 | # | Title | User Story | Finish Date | Status |
 |---|:-----:| :--------: |:----------:|:---:|
-|01| Offline Behavior | 08.01.01| Nov.9|<ul><li>- [ ] Finish|
-|02| Photographs | 09.01.01 ~ 09.03.01| Nov.10|<ul><li>- [ ] Finish|
-|03| Geolocation and Maps | 10.01.01 ~  10.03.01| Nov.11|<ul><li>- [ ] Finish|
-|04| Body-locations | 11.01.01 ~  11.04.01| Nov.11|<ul><li>- [ ] Finish|
+|01| Offline Behavior | 08.01.01| Nov.14|<ul><li>- [ ] Finish|
+|02| Photographs | 09.01.01 ~ 09.03.01| Nov.15|<ul><li>- [ ] Finish|
+|03| Geolocation and Maps | 10.01.01 ~  10.03.01| Nov.16|<ul><li>- [ ] Finish|
+|04| Body-locations | 11.01.01 ~  11.04.01| Nov.17|<ul><li>- [ ] Finish|
 
 ## Nov.18
 1. First JavaDoc generated and uploaded
