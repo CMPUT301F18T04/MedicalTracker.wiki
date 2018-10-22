@@ -1,5 +1,5 @@
 * This page is for describing (using detailed textual use cases) the tasks for using the application.
-* This page presents use case 7 through 10.
+* This page presents use case Offline behavior, Photographs, Geo-location and Maps and Body-locations.
 <br/>
 <br/>
 
@@ -17,6 +17,8 @@
 | Description  | Care providers can view patients he/she is assigned to      |
 |Use Story| US 08.01.01 |
 |Trigger|     |
+|Precondition|Offline|
+|Postcondition|Changes gets stored in App|
 |Basic Flow|  1. User clicks login button <br/>    2. A list of patients is shown |
 
 <br/>
@@ -34,7 +36,9 @@
 | Actor(s)| Patient |
 | Description  | Patient can optionally add one or more photographs to a record of his/her |
 |Use Story| US 09.01.01 |
-|Trigger|     |
+|Trigger| add photo button    |
+|Precondition|The user is a patient|
+|Postcondition|Changes gets stored in App|
 |Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edit button on the record details page <br/> 3. User presses addPhoto button to open camera <br/> 4. User presses shot button to take a picture <br/> 5. User presses confirm button in preview page to save the photograph and jump to <br/> record detail activity or presses cancel button in preview page to open the camera again |
 
 <br/>
@@ -48,7 +52,9 @@
 | Actor(s)| care provider |
 | Description  |  Patient can add at least 10 photographs to one record |
 |Use Story| US 09.01.02 |
-|Trigger|     |
+|Trigger| Over the limit    |
+|Precondition|The user has a record|
+|Postcondition|Changes gets stored in App|
 |Basic Flow|  1. In the record detail page, remind the user that how many more photographs she/he can added  <br/> 2. If the number of photographs of the record is equal to the limitation, remind the user to <br/> delete photos before he/she added photos |
 
 <br/>
@@ -63,38 +69,44 @@
 | Description | Care provider or patient can view any photograph for a record |
 |Use Story| US 09.02.01 |
 |Trigger|   |
+|Precondition|The viewer is a registered user|
+|Postcondition|None|
 |Basic Flow| 1.User presses on a specific record <br/>2. The record details are shown and User presses on the thumbnail of photographs <br/> 3. All photographs of the record are shown |
 
 <br/>
 
-* As a sys admin, I want each photograph to be under 65536 bytes in size.
+* As a system admin, I want each photograph to be under 65536 bytes in size.
 
 |  |  |
 |:-------|:------------|
 | ID | 8.4 |
 | Name | Photograph size constraint |
-|Actor(s)| Sys admin |
-| Description | Sys admin restricts photograph size to be under 65536 bytes |
+|Actor(s)| System admin |
+| Description | System admin restricts photograph size to be under 65536 bytes |
 |Use Story| US 09.03.01 |
-|Trigger|   |
+|Trigger| Over the limit  |
+|Precondition|There is photo uploaded|
+|Postcondition|None|
 |Basic Flow| 1.User presses confirm button in preview page <br/>2. The app checks if the photograph's size is over <br/> 65536 bytes and if so, adjust the size of the preview page |
 <br/>
 
-**9. Geolocation and Maps**
+**9. Geo-location and Maps**
 
 <br/>
 
-* As a patient, I want to specify a geo location on a map of a record.
+* As a patient, I want to specify a geo-location on a map of a record.
 
 |  |  |
 |:-------|:------------|
 | ID | 9.1 |
 | Name | Specify geo locations |
 |Actor(s)| Patient |
-| Description | Patient can specify the geolocation of a record |
+| Description | Patient can specify the geo-location of a record |
 |Use Story| US 10.01.01 |
-|Trigger|   |
-|Basic Flow| 1. User presses GPS location button in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geolocation on the map <br/> 4. User presses the confirm button to add the geolocation |
+|Trigger| choose geo-location  |
+|Precondition|There is a record|
+|Postcondition|New data gets stored in App|
+|Basic Flow| 1. User presses GPS location button in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geo-location on the map <br/> 4. User presses the confirm button to add the geo-location |
 
 <br/>
 
@@ -103,12 +115,14 @@
 |  |  |
 |:-------|:------------|
 | ID | 9.2 |
-| Name | View geolocations |
+| Name | View geo-locations |
 |Actor(s)| Care provider and patient |
-| Description | A care provider or patient can view the geolocation of a record |
+| Description | A care provider or patient can view the geo-location of a record |
 |Use Story| US 10.02.01 |
-|Trigger|   |
-|Basic Flow| 1. User presses geolocation button on record detail page <br/> 2. App displays the geolocation on a map |
+|Trigger|click on a record   |
+|Precondition|There is a record|
+|Postcondition|None|
+|Basic Flow| 1. User presses geo-location button on record detail page <br/> 2. App displays the geo-location on a map |
 
 <br/>
 
@@ -117,12 +131,14 @@
 |  |  |
 |:-------|:------------|
 | ID | 9.3 |
-| Name | View all geolocations |
+| Name | View all geo-locations |
 |Actor(s)| Care provider and patient |
-| Description | A care provider or patient can view all geolocations of records |
+| Description | A care provider or patient can view all geo-locations of records |
 |Use Story| US 10.03.01 |
-|Trigger|   |
-|Basic Flow| 1. User click a view_all_locations button on the map <br/> 2. App displays all geolocations of records on the map |
+|Trigger| click on map option  |
+|Precondition|Records have geo-location|
+|Postcondition|None|
+|Basic Flow| 1. User click a view_all_locations button on the map <br/> 2. App displays all geo-locations of records on the map |
 
 <br/>
 
@@ -139,7 +155,9 @@
 |Actor(s)| Patient |
 | Description | A patient can upload at least two body location photos for each record |
 |Use Story| US 11.01.01 |
-|Trigger|   |
+|Trigger|upload photo   |
+|Precondition|The user is a patient|
+|Postcondition|Changes gets stored in App|
 |Basic Flow| 1. User presses body location area to enable camera <br/> 2. User takes photos <br/> 3. User choose a body location photo and indicate a point location |
 
 <br/>
@@ -153,7 +171,9 @@
 |Actor(s)| Patient |
 | Description |As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo |
 |Use Story| US 11.02.01 |
-|Trigger|   |
+|Trigger| None  |
+|Precondition|The user is a patient|
+|Postcondition|None|
 |Basic Flow| 1. When user add a new record, he/she is required to add body location photos |
 
 <br/>
@@ -167,8 +187,10 @@
 |Actor(s)| Patient |
 | Description | As a patient, I should be able to have at least 2 body location pictures |
 |Use Story| US 11.03.01 |
-|Trigger|  |
-|Basic Flow| 1. User should be able to add 2+ body location photos for each record |
+|Trigger|None  |
+|Precondition|The user is a patient|
+|Postcondition|None|
+|Basic Flow| 1. Upload photos <br/> 2. User should be able to add 2+ body location photos for each record |
 
 <br/>
 
@@ -181,5 +203,9 @@
 |Actor(s)| Patient |
 | Description | As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture |
 |Use Story| US 11.04.01 |
-|Trigger|   |
+|Trigger|photo click   |
+|Precondition|The user is a patient|
+|Postcondition|None|
 |Basic Flow| 1. User presses body location photos photos in record detail page <br/> 2. App displays the body location photos with a clear indicator of a point |
+
+<br/><br/>
