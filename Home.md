@@ -4,12 +4,12 @@
 
 **Team Members:** 
 <br/>
-* Annabelle Zhang
-* DevinDai13
-* HumphreyLu6
-* PeterMa9621
-* xinyang4
-* Yuan Wang
+* Annabelle Zhang - Qiaoyan Z
+* DevinDai13 - Devin D
+* HumphreyLu6 - Zhonghao L
+* PeterMa9621 - Jingyuan M
+* xinyang4 - Xinyang L
+* Yuan Wang - Yuan W
 <br/>
 <br/>
 
