@@ -3,14 +3,10 @@
 <br/>
 
 **Team Members:**
-<br/> 
-- Annabelle Zhang
-- DevinDai13
-- HumphreyLu6
-- PeterMa9621
-- xinyang4
-- Yuan Wang
-<br/><br/>
+<br/>
+test
+<br/>
+<br/>
 
 **Project Part 2 Requirements:**
 
