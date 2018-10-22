@@ -93,7 +93,7 @@ Project Part 1 has been completed on Oct.12
 |04| Body-locations | 11.01.01 ~  11.04.01| Nov.17|<ul><li>- [ ] Finish|
 
 ## Nov.18
-1. First JavaDoc generated and upload
+1. First JavaDoc generate and upload
 2. Code Documentation amendment
 3. Test Cases finish
 4. Object-Oriented Design upload
