@@ -65,11 +65,12 @@ Project Part 1 has been completed on Oct.12
 # Project Part 4 -- Half-Way Prototype
 
 ## Nov.3   (Project 4 first meeting)
-1. Address the feedback of project 3 from TA
-2. Discuss the codes testing and test cases
-3. Discuss the object-oriented design
-4. Delivery all tasks
-
+| # | Task | Finish Date | Status |
+|---|:-----:| :--------:|:---:|
+|01| Address the feedback of project 3 from TA | Nov.3|<ul><li>- [ ] Finish|
+|02|Discuss the codes testing and test cases | Nov.3|<ul><li>- [ ] Finish|
+|03| Discuss the object-oriented design | Nov.3|<ul><li>- [ ] Finish|
+|04| Delivery all tasks |Nov.3|<ul><li>- [ ] Finish|
 ## Nov.4
 | # | Title | User Story | Finish Date | Status |
 |---|:-----:| :--------: |:----------:|:---:|
