@@ -14,3 +14,4 @@
 |Timestamp| A record of time of when a photo uploaded to the App is taken.|
 |Photo| An image that the user chooses to upload to the App to indicate a health problem.|
 |Keyword|Words that the user can type into the search bar and get certain results back.|
+|Comment|Words that the doctor will give for a patient's record.|
