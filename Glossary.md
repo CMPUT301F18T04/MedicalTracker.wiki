@@ -1,4 +1,6 @@
 * Definition of special terminology in the application domain.
+* This page will be updated as the project progresses.
+<br/>
 
 | Name  |  Description |
 |:-------|:------------|
