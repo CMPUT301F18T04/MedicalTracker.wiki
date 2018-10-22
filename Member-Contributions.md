@@ -8,3 +8,4 @@ Everyone joins this organization.
 |Devin Dai|Finished Use Case (4, 5, 6)|
 |Yuan Wang|Finished the Release Plan|
 |xinyang Li|Finished Use Case (1, 2, 3)|
+|Zhonghao Lu|Finished Use Case (7, 8, 9, 10)|
