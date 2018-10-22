@@ -5,12 +5,12 @@ Project Part 1 has been completed on Oct.12
 
 # Project Part 2 -- Requirements Analysis, Prototyping, Project Plan
 
-## Oct.16   (Project 2 first meeting)
+## Oct.16   (Part 2 first meeting)
 1. Assigned tasks to each team member.
 2. Discuss the design of the user interface.
 3. Added use cases to Wiki.
 
-## Oct.17   (Project 2 second meeting)
+## Oct.17   (Part 2 second meeting)
 1. Finished the discuss of the user interface.
 2. Add the first part of the user interface to Wiki.
 3. Discuss the use cases.
@@ -33,11 +33,11 @@ Project Part 1 has been completed on Oct.12
 4. Review the Wiki page and final checking.
 5. Added contributions of each team member.
 
-## Oct.22   Project 2 Finish and Due
+## Oct.22   Project Part 2 Finish and Due
 
 # Project Part 3 -- Object-Oriented Analysis and Design
 
-## Oct.24   (Project 3 first meeting)
+## Oct.24   (Part 3 first meeting)
 1. Discuss the feedback on project 2 from TA
 2. Discuss the documentation and UML diagram
 3. Discuss the unit test coding
@@ -47,7 +47,7 @@ Project Part 1 has been completed on Oct.12
 1. Start on documentation and UML diagram
 2. Start on unit tests coding
 
-## Oct.27   Project 3 second meeting
+## Oct.27   (Part 3 second meeting)
 1. Review the UML diagram
 2. Review the unit test code
 
@@ -60,11 +60,11 @@ Project Part 1 has been completed on Oct.12
 2. Finish individual Peer Review Form
 3. Finish the unit test code
 
-## Nov.2   Project 3 Finish and Due
+## Nov.2   Project Part 3 Finish and Due
 
 # Project Part 4 -- Half-Way Prototype
 
-## Nov.3   (Project 4 first meeting)
+## Nov.3   (Part 4 first meeting)
 | # | Task | Finish Date | Status |
 |---|:-----:| :--------:|:---:|
 |01| Address the feedback of project 3 from TA | Nov.3|<ul><li>- [ ] Finish|
@@ -108,7 +108,7 @@ Project Part 1 has been completed on Oct.12
 |03| Release Planning update | Nov.19|<ul><li>- [ ] Finish|
 |04| Small fixes to the code |Nov.19|<ul><li>- [ ] Finish|
 
-## Nov.20  Project 4 Finish and Due
+## Nov.20  Project Part 4 Finish and Due
 
 # Project Part 5 -- Final Prototype
 This section will be updated later in the project.
