@@ -1,10 +1,11 @@
 * Welcome to the MedicalTracker wiki!
 * This home page will be updated as the the project progresses
 <br/>
-
-**Team Members:**
-<br/>
 test
+**Team Members:** 
+<br/>
+<br/>
+<br/>
 <br/>
 <br/>
 
