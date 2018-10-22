@@ -1,11 +1,15 @@
 * Welcome to the MedicalTracker wiki!
 * This home page will be updated as the the project progresses
 <br/>
-test
+
 **Team Members:** 
 <br/>
-<br/>
-<br/>
+* Annabelle Zhang
+* DevinDai13
+* HumphreyLu6
+* PeterMa9621
+* xinyang4
+* Yuan Wang
 <br/>
 <br/>
 
