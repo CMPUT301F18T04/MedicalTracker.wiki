@@ -12,9 +12,9 @@
 **Project Part 2 Requirements:**
 
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/User-Interface-Mockup-and-Storyboard)
-* [Use Case (1, 2, 3)](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/User-case%EF%BC%881,2,3%EF%BC%89)
+* [Use Case (1, 2, 3)](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/User-Cases%EF%BC%881,-2,-3%EF%BC%89)
 * [Use Case (4, 5, 6)](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Use-Cases-(4,-5,-6))
-* [Use Case (7, 8, 9, 10)](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Use_cases-7,8,9,10)
+* [Use Case (7, 8, 9, 10)](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Use-Cases-(7,-8,-9,-10))
 * [Release planning](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Glossary)
 * [Information Sources](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Information-Sources)
