@@ -43,7 +43,7 @@
 | Purpose  | Search records based on body-location |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can Geo-location to search <br/> through all records |
-|Use Story| US 04.02.01 |
+|Use Story| US 04.03.01 |
 |Trigger| Search button    |
 |Precondition| The user selects body-location |
 |Postcondition| None |
