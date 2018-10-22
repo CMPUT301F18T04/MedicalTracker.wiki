@@ -1,5 +1,12 @@
-# 1. Task Bases
-#### the ID is an unique id we have assigned to each use case and use story is the use story that the use case is related to.
+* This page is for describing (using detailed textual use cases) the tasks for using the application.
+* This page presents use case for Task Basics, Record Details and User Profile.
+<br/>
+
+#### ID is an unique id we have assigned to each use case and use story is the use story that the use case is related to.
+<br/>
+
+**1. Task Bases**
+
 * As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
 
 |        |      |
@@ -97,8 +104,9 @@
 |Precondition| edit the information to press the line of each problem, it will show the edit button |
 |Postcondition| new data gets stored in App |
 |Basic Flow|  1. in the edit page it has a record button   <br/>    2. press add and you can add the photo, location and comments in next page <br/>   3. press the confirm button to go back to the main page|
+<br/>
 
-# 2. Record Details
+**2. Record Details**
 
 * As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
 
@@ -225,8 +233,9 @@
 |Precondition| in the top of the right side, it has a "?" signal |
 |Postcondition| none |
 |Basic Flow|  1.  when you take the photo in record page, press the camera button  <br/>    2. it will start to take photo, but when you finish in the top you can see a "?" signal  <br/>   3. that is tell you you can see some method to know how to take a photo to help the doctor see it clearly  <br/> 4. when you finished, press add button|
+<br/>
 
-# 3. User Profile
+**3. User Profile**
 
 * As a patient, I want a profile with a unique userid and my contact information.
 
