@@ -9,5 +9,8 @@
 | Profile| User's profile contains something that allows the user to modify. |
 | Doctor  | Same meaning with Care providers.      |
 |GPS Location| Geographic location retrieved for a user's record. |
-|Body Location| A location on the users' body that needs checking  |
+|Body Location| A location on the users' body that needs checking.  |
 |Main Page| The first page after login. The main page contains navigation of other pages.    |
+|Timestamp| A record of time of when a photo uploaded to the App is taken.|
+|Photo| An image that the user chooses to upload to the App to indicate a health problem.|
+|Keyword|Words that the user can type into the search bar and get certain results back.|
