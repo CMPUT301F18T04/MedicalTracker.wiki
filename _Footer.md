@@ -1,2 +1,2 @@
 Medical Tracker: Maintain your records, track your life!
-<br>Copyright (C) 2018  Annabelle Zhang, Devin Dai, Humphrey Lu, Peter Ma, Lexi Li, Yuan Wang
+<br>Copyright (C) 2018  Qiaoyan Zhang, Devin Dai, Zhonghao Lu, Jingyuan Ma, Lexi Li, Yuan Wang
