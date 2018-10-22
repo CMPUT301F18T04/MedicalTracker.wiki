@@ -6,3 +6,4 @@ Everyone joins this organization.
 |:-------|:------------|
 | Jingyuan Ma  | Finished User Interface MockUp. |
 |Devin Dai|Finished Use Case (4, 5, 6)|
+|Yuan Wang|Finished the Release Plan|
