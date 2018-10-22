@@ -9,3 +9,4 @@ Everyone joins this organization.
 |Yuan Wang|Finished the Release Plan|
 |xinyang Li|Finished Use Case (1, 2, 3)|
 |Zhonghao Lu|Finished Use Case (7, 8, 9, 10)|
+|Qiaoyan Zhang|Finished User Interface StoryBoard|
