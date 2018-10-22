@@ -5,6 +5,7 @@
 
 **4. Searching**
 <br/>
+
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
 
 |        |      |
@@ -20,6 +21,7 @@
 |Basic Flow|  1. The user can enter keywords in search bar <br/>    2. The User presses the search button  <br/> 3. Screen returns a list of all records/problems containing the keywords|
 
 <br/>
+
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 
 |        |      |
@@ -35,6 +37,7 @@
 |Basic Flow|  1. The user chooses Geo-location for searching <br/>    2. The User presses the search button  <br/> 3. Screen returns a list of all records/problems near that geo-location|
 
 <br/>
+
 * As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
 |        |      |
@@ -53,6 +56,7 @@
 
 **5. Patient Assigned**
 <br/>
+
 * As a care provider, I want to view a list of patients I am assigned to.
 
 |        |      |
@@ -71,6 +75,7 @@
 
 **6. Care Provider**
 <br/>
+
 * As a care provider, I want to add patients that I am assigned to.
 
 |        |      |
@@ -86,6 +91,7 @@
 |Basic Flow|1. The user can click the "+" button on the top right corner to add patients <br/> 2. The click takes the use to another activity <br/> 3. The use can then select from a list of available patients |
 
 <br/>
+
 * As a care provider, I want to want to browse my patients problems.
 
 |        |      |
@@ -101,6 +107,7 @@
 |Basic Flow| 1. The user clicks on a patient's name <br/> 2. The click takes the user to another activity <br/> 3. The new activity displays a list of the selected patient's records/problems |
 
 <br/>
+
 * As a care provider, I want to add comment records to my patients' problems
 
 |        |      |
