@@ -5,7 +5,11 @@
 
 **7. Offline behavior**
 
-| Type  |  Description |
+<br/>
+
+* As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
+
+|   |   |
 |:-------|:------------|
 | ID  | 7.1 |
 | Name  | View patients assigned to  |
@@ -15,9 +19,15 @@
 |Trigger|     |
 |Basic Flow|  1. User clicks login button <br/>    2. A list of patients is shown |
 
+<br/>
+
 **8. Photographs**
 
-| Type  |  Description |
+<br/>
+
+* As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
+
+|  |   |
 |:-------|:------------|
 | ID  | 8.1 |
 | Name  | Attach photographs to a record |
@@ -27,7 +37,11 @@
 |Trigger|     |
 |Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edit button on the record details page <br/> 3. User presses addPhoto button to open camera <br/> 4. User presses shot button to take a picture <br/> 5. User presses confirm button in preview page to save the photograph and jump to <br/> record detail activity or presses cancel button in preview page to open the camera again |
 
-| Type  |  Description |
+<br/>
+
+* As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
+
+|   |   |
 |:-------|:------------|
 | ID  | 8.2 |
 | Name  | The maximum number of photographs to a record |
@@ -37,7 +51,11 @@
 |Trigger|     |
 |Basic Flow|  1. In the record detail page, remind the user that how many more photographs she/he can added  <br/> 2. If the number of photographs of the record is equal to the limitation, remind the user to <br/> delete photos before he/she added photos |
 
-| Type | Description |
+<br/>
+
+* As a patient or care provider, I want to view any attached photograph for a record.
+
+|  |  |
 |:-------|:------------|
 | ID | 8.3 |
 | Name | View attached photographs |
@@ -47,7 +65,11 @@
 |Trigger|   |
 |Basic Flow| 1.User presses on a specific record <br/>2. The record details are shown and User presses on the thumbnail of photographs <br/> 3. All photographs of the record are shown |
 
-| Type | Description |
+<br/>
+
+* As a sys admin, I want each photograph to be under 65536 bytes in size.
+
+|  |  |
 |:-------|:------------|
 | ID | 8.4 |
 | Name | Photograph size constraint |
@@ -56,10 +78,15 @@
 |Use Story| US 09.03.01 |
 |Trigger|   |
 |Basic Flow| 1.User presses confirm button in preview page <br/>2. The app checks if the photograph's size is over <br/> 65536 bytes and if so, adjust the size of the preview page |
+<br/>
 
 **9. Geolocation and Maps**
 
-| Type | Description |
+<br/>
+
+* As a patient, I want to specify a geo location on a map of a record.
+
+|  |  |
 |:-------|:------------|
 | ID | 9.1 |
 | Name | Specify geo locations |
@@ -69,7 +96,11 @@
 |Trigger|   |
 |Basic Flow| 1. User presses GPS location button in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geolocation on the map <br/> 4. User presses the confirm button to add the geolocation |
 
-| Type | Description |
+<br/>
+
+* As a patient or provider, I want to view any geo location for a record, on a map.
+
+|  |  |
 |:-------|:------------|
 | ID | 9.2 |
 | Name | View geolocations |
@@ -79,7 +110,11 @@
 |Trigger|   |
 |Basic Flow| 1. User presses geolocation button on record detail page <br/> 2. App displays the geolocation on a map |
 
-| Type | Description |
+<br/>
+
+* As a patient or care provider, I want to see a map of all records for a patient (that have locations).
+
+|  |  |
 |:-------|:------------|
 | ID | 9.3 |
 | Name | View all geolocations |
@@ -89,9 +124,15 @@
 |Trigger|   |
 |Basic Flow| 1. User click a view_all_locations button on the map <br/> 2. App displays all geolocations of records on the map |
 
+<br/>
+
 **10. Body_locations**
 
-| Type | Description |
+<br/>
+
+* As a patient, I want to upload at least front and back body-location photos so I may indicate where photo records were taken on my body.
+
+|  |  |
 |:-------|:------------|
 | ID | 10.1 |
 | Name | Upload body location photos |
@@ -101,7 +142,11 @@
 |Trigger|   |
 |Basic Flow| 1. User presses body location area to enable camera <br/> 2. User takes photos <br/> 3. User choose a body location photo and indicate a point location |
 
-| Type | Description |
+<br/>
+
+* As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo.
+
+|  |  |
 |:-------|:------------|
 | ID | 10.2 |
 | Name | Body location references |
@@ -111,7 +156,11 @@
 |Trigger|   |
 |Basic Flow| 1. When user add a new record, he/she is required to add body location photos |
 
-| Type | Description |
+<br/>
+
+* As a patient, I should be able to have at least 2 body location pictures.
+
+|  |  |
 |:-------|:------------|
 | ID | 10.3 |
 | Name | Number of body locations |
@@ -121,7 +170,11 @@
 |Trigger|  |
 |Basic Flow| 1. User should be able to add 2+ body location photos for each record |
 
-| Type | Description |
+<br/>
+
+* As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
+
+|  |  |
 |:-------|:------------|
 | ID | 10.4 |
 | Name | View body location photos |
