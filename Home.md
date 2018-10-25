@@ -8,7 +8,7 @@
 * DevinDai13 - Devin D
 * HumphreyLu6 - Zhonghao L
 * PeterMa9621 - Jingyuan M
-* xinyang4 - Xinyang L
+* xinyanglib - Xinyang L
 * Yuan Wang - Yuan W
 <br/>
 <br/>
