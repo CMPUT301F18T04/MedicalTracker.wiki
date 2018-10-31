@@ -7,7 +7,7 @@
 
 <br/>
 
-* As a care provider, I want to add patients that I am assigned to.
+* As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 
 |   |   |
 |:-------|:------------|
