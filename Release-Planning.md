@@ -38,27 +38,27 @@ Project Part 1 has been completed on Oct.12
 # Project Part 3 -- Object-Oriented Analysis and Design
 
 ## Oct.24   (Part 3 first meeting)
-1. Discuss the feedback on project 2 from TA
-2. Discuss the documentation and UML diagram
-3. Discuss the unit test coding
-4. Delivery all tasks
+1. Discussed the feedback on project 2 from TA
+2. Discussed the documentation and UML diagram
+3. Discussed the unit test coding
+4. Delivered all tasks
 
 ## Oct.25
-1. Start on documentation and UML diagram
-2. Start on unit tests coding
+1. Started on documentation and UML diagram
+2. Started on unit tests coding
 
 ## Oct.27   (Part 3 second meeting)
-1. Review the UML diagram
-2. Review the unit test code
+1. Reviewed the UML diagram
+2. Reviewed the unit test code
 
 ## Oct.28 
-1. Test the unit tests codes
-2. Modify the UML diagram
+1. Tested the unit tests codes
+2. Modified the UML diagram
 
 ## Nov.1 
-1. Add documentation and UML diagrams to Wiki
-2. Finish individual Peer Review Form
-3. Finish the unit test code
+1. Added documentation and UML diagrams to Wiki
+2. Finished individual Peer Review Form
+3. Finished the unit test code
 
 ## Nov.2   Project Part 3 Finish and Due
 
