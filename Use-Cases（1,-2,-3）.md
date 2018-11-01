@@ -12,98 +12,98 @@
 |        |      |
 |:-------|:------------|
 | ID  | 1.1  | 
-| Purpose  | Record patients problems |
+| Name  | Record patients problems |
 | Actor(s)| Patient |
 | Description  | The patients can change their title of problems, date information, the description of problems |
 |Use Story| US 01.01.01 |
-|Trigger|"+" button |
+|Trigger|The user chooses to record problem |
 |Precondition| The patients has a problem in his body and they have their account  |
 |Postcondition| Data gets stored in the accounts |
-|Basic Flow|  1. Patients login their accounts <br/>    2.it goes the main manual and press "+" image   <br/> 3. Patient can input the title/ date/ brief description about their problem <br/>   4. Patient press the apply button, the problem will be stored in a account.|
+|Basic Flow|  1. Patients login their accounts <br/>    2.it goes the main manual and chooses add image   <br/> 3. Patient can input the title/ date/ brief description about their problem <br/>   4. Patient confirms and the problem is stored in an database.|
 
 * As a patient, I want the maximum length of the task title to be at least 30 characters.
 
 |        |      |
 |:-------|:------------|
 | ID  | 1.2  | 
-| Purpose  | Maximum characters in title |
+| Name  | Maximum characters in title |
 | Actor(s)| Patient |
 | Description  | The task title can only have at least 30 characters |
 |Use Story| US 01.01.02 |
-|Trigger| Fill the blank about title  |
-|Precondition| The patient knows their task of the title |
-|Postcondition| Return the maximum character if the patient filled illegal  |
-|Basic Flow|  1. In the adding record page, the patients can fill the black of the title  <br/>    2. Input the message if it is outweigh 30 characters, it will show a over 30 characters in title blank  <br/> 3. Successful if all the information is legally |
+|Trigger| The user chooses to enter over 30 characters for title  |
+|Precondition| Title is entered |
+|Postcondition| None  |
+|Basic Flow|  1. The user fills in title  <br/>   2. Error message occurs if it is over 30 characters <br/> |
 
 * As a patient, I want the maximum length of the task description to be at least 300 characters.
 
 |        |      |
 |:-------|:------------|
 | ID  | 1.3  | 
-| Purpose  | Maximum characters in description |
+| Name  | Maximum characters in description |
 | Actor(s)| Patient |
 | Description  | The limit of words in description can only have at least 30 characters |
 |Use Story| US 01.01.03 |
-|Trigger| Fill the blank about description |
-|Precondition| The patients know how to describe the description of their problem |
-|Postcondition| Return the maximum character if the patients filled blank illegally |
-|Basic Flow|  1. In the adding record page, the patients can fill the black of the description about their problem <br/>    2.input the message if it is outweigh 300 characters, it will show a over 300 characters  <br/> 3. Successful if all the information is legally  |
+|Trigger| The user chooses to enter over 300 characters for description   |
+|Precondition| Description is entered |
+|Postcondition| None |
+|Basic Flow|  1. The user fills in description  <br/>   2. Error message occurs if it is over 300 characters <br/>  |
 
 * As a patient, I want to view a list of my problems, with their titles, dates, and number of records.
 
 |        |      |
 |:-------|:------------|
 | ID  | 1.4  | 
-| Purpose  | List problem and show the history |
+| Name  | List problem and show the history |
 | Actor(s)| Patient |
 | Description  | Show the problem history that includes their titles, dates, number of records |
 |Use Story| US 01.02.01 |
-|Trigger| Press add button |
-|Precondition| Check specific information on a problem |
-|Postcondition| On processing |
-|Basic Flow|  1. The patients must finished their problem  <br/>    2. It go back to the history and patient can check the title and date in the thumbnail rows <br/> 3. Getting more information can press the record button <br/> 4. In this main page, the top right corner it has a button that is to check the number of records|
+|Trigger| None |
+|Precondition| The user is a patient |
+|Postcondition| None |
+|Basic Flow|  1. The list is displayed on the main page|
 
 * As a patient, I want to edit the details for any one of my problems.
 
 |        |      |
 |:-------|:------------|
 | ID  | 1.5  | 
-| Purpose  | Edit the problem to change data |
+| Name  | Edit the problem to change data |
 | Actor(s)| Patient |
 | Description  | Edit details for list of the history problem |
 |Use Story| US 01.03.01 |
-|Trigger|Edit button |
-|Precondition| Edit the information to press the line of each problem, it will show the edit button |
-|Postcondition| new changes gets stored in App |
-|Basic Flow|  1. Press the rows of the problems history that you want to change   <br/>    2. It can show the edit button in the thumbnail rows <br/> 3. Press the edit button and change the title or description that you want|
+|Trigger|The user chooses to edit details of a problem|
+|Precondition| There exists a problem to edit |
+|Postcondition| New changes gets stored in App |
+|Basic Flow|  1. The user chooses a problem to edit   <br/>    2. The choice will take the user to a different page for editing|
 
 * As a patient, I want to delete a problem of mine.
 
 |        |      |
 |:-------|:------------|
 | ID  | 1.6  | 
-| Purpose  | delete the problem |
+| Name  | delete the problem |
 | Actor(s)| patient |
 | Description  | delete a problem in history |
 |Use Story| US 01.04.01 |
-|Trigger| Delete button |
-|Precondition| The patient already have all information about their problem |
+|Trigger| The user chooses to delete a problem |
+|Precondition| There is a problem to delete |
 |Postcondition| Data gets wiped from the App |
-|Basic Flow|  1. Press the rows of the problems history that you want to change   <br/>    2. It can show the delete button in the thumbnail rows <br/> 3. Press the delete button to delete the problem <br/>  4. Successful, the problem is gone.|
+|Basic Flow|  1. The user chooses a problem to delete   <br/>    2. Confirm the deletion|
 
 * As a patient I want to add records (photos, locations, comments) to problems.
 
 |        |      |
 |:-------|:------------|
 | ID  | 1.7  | 
-| Purpose  | Add records in problems |
+| Name  | Add records in problems |
 | Actor(s)| Patient |
 | Description  | Add photo, location and comments in problems |
 |Use Story| US 01.05.01 |
-|Trigger|Add record button |
-|Precondition| Edit the information to press the line of each problem, it will show the edit button |
-|Postcondition| New data gets stored in App |
-|Basic Flow|  1. In the edit page it has a record button   <br/>    2. Press add and you can add the photo, location and comments in next page <br/>   3. Press the confirm button to go back to the main page|
+|Trigger|The user chooses to add records |
+|Precondition| The user is a patient|
+|Postcondition| New data gets stored in the App |
+|Basic Flow|  1. The user chooses the add records option   <br/>    2. The choice will take the user to another page <br/>   3. The user then enters information about the new record|
 <br/>
 
 **2. Record Details**
@@ -113,39 +113,39 @@
 |        |      |
 |:-------|:------------|
 | ID  | 2.1  | 
-| Purpose  | View all the records |
+| Name  | View all the records |
 | Actor(s)| Patient, Care provider |
 | Description  | Review the records include the title, description and photo etc... |
 |Use Story| US 02.01.01 |
-|Trigger| Add record button |
-|Precondition| The patients already have their problem |
-|Postcondition| none |
-|Basic Flow|  1. In the history, a list of view show all the problem  <br/>    2. The patients or Care provider wants to review the detail can press the record button in thumbnail line <br/>   3. It will go to record page, that shows all detail problem information. |
+|Trigger| The user chooses to view records |
+|Precondition| There is a record to view |
+|Postcondition| None |
+|Basic Flow|  1. The user chooses a records to view  <br/>    2. The choice will take the user to a detailed view page |
 
 * As a patient, I want to add records to problems.
 
 |        |      |
 |:-------|:------------|
 | ID  | 2.2  | 
-| Purpose  | Add records |
+| Name  | Add records |
 | Actor(s)| Patient |
 | Description  | Add the record in one problem |
 |Use Story| US 02.02.01 |
-|Trigger|Add record button |
-|Precondition| Record button in the top right of main page |
-|Postcondition| New data gets stored in App |
-|Basic Flow|  1. In the history thumbnail rows   <br/>    2. Press record button it will go to the record page  <br/>   3. You can change the location ... if finished, press the confirm button to go back to the main page|
+|Trigger|The user chooses to add records |
+|Precondition| The user is a patient |
+|Postcondition| New data gets stored in the App |
+|Basic Flow|  1. The user chooses the add record option   <br/>    2. The choice will take the user to another page to enter information  <br/> |
 
 * As a patient, records can have a geo-location.
 
 |        |      |
 |:-------|:------------|
 | ID  | 2.3  | 
-| Purpose  | Add records |
+| Name  | Add records |
 | Actor(s)| Patient |
 | Description  | Getting a geo-location in adding the record |
 |Use Story| US 02.03.01 |
-|Trigger| Add record button |
+|Trigger| The user chooses to have a geo-location for a record |
 |Precondition| The patient already filled the problem information and wants to add their location |
 |Postcondition| New data gets stored in App |
 |Basic Flow|  1. In the history thumbnail rows   <br/>    2. Press record button it will go to the record page  <br/>   3. You can press location. <br/> 4. It will show a map(same as google map), if the location is not correct, you can enter a correct location by hand-type. <br/> 5.It will return to the record page and it will already added <br/> 6.When you finished, press the confirm button to go back to the main page|
@@ -155,7 +155,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 2.4  | 
-| Purpose  | Add records about body location |
+| Name  | Add records about body location |
 | Actor(s)| Patient |
 | Description  | Add the record in their body location |
 |Use Story| US 02.04.01 |
@@ -169,7 +169,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 2.5  | 
-| Purpose  | Add records about body location |
+| Name  | Add records about body location |
 | Actor(s)| Patient |
 | Description  | Add the record that include the title and comment |
 |Use Story| US 02.05.01 |
@@ -183,7 +183,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 2.6  | 
-| Purpose  | Add records about body location |
+| Name  | Add records about body location |
 | Actor(s)| Patient |
 | Description  | Add the record that include the title and comment |
 |Use Story| US 02.06.01 |
@@ -197,7 +197,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 2.7  | 
-| Purpose  | Add records about body location |
+| Name  | Add records about body location |
 | Actor(s)| Care provider |
 | Description  | Add the new comment record for patients |
 |Use Story| US 02.07.01 |
@@ -211,7 +211,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 2.8  | 
-| Purpose  | Records has a timestamp |
+| Name  | Records has a timestamp |
 | Actor(s)| Patients |
 | Description  | Add record it will get a time automatically |
 |Use Story| US 02.08.01 |
@@ -225,7 +225,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 2.9  | 
-| Purpose  | Get some method to make my photo |
+| Name  | Get some method to make my photo |
 | Actor(s)| Patients |
 | Description  | Some method/Hints of helping User to take consistent photos in order to convenient for doctor to see |
 |Use Story| US 02.09.01 |
@@ -242,7 +242,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 3.1  | 
-| Purpose  | User-id is unique |
+| Name  | User-id is unique |
 | Actor(s)| Patients |
 | Description  | A profile with a unique user-id and my contact information in patients |
 |Use Story| US 03.01.01 |
@@ -256,7 +256,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 3.2  | 
-| Purpose  | Check the limit of user-id |
+| Name  | Check the limit of user-id |
 | Actor(s)| Patients |
 | Description  | The minimum user-id to be at least 8 characters |
 |Use Story| US 03.01.02 |
@@ -270,7 +270,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 3.3  | 
-| Purpose  | Contact information |
+| Name  | Contact information |
 | Actor(s)| Patients |
 | Description  | Contact information to include an email address and a phone number |
 |Use Story| US 03.01.03 |
@@ -284,7 +284,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 3.4  | 
-| Purpose  | Edit the contact information |
+| Name  | Edit the contact information |
 | Actor(s)| Patients |
 | Description  | Edit the contact information in my profile |
 |Use Story| US 03.02.01 |
@@ -298,7 +298,7 @@
 |        |      |
 |:-------|:------------|
 | ID  | 3.5  | 
-| Purpose  | Retrieve information |
+| Name  | Retrieve information |
 | Actor(s)| Patients, Care provider |
 | Description  | People can retrieve their information in any time. |
 |Use Story| US 03.03.01 |
