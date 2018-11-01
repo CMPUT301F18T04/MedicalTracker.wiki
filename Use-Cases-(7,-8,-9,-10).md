@@ -15,7 +15,7 @@
 | Name  | View patients assigned to  |
 | Actor(s)| Care provider |
 | Description  | Care providers can view patients he/she is assigned to      |
-|Use Story| US 08.01.01 |
+|User Story| US 08.01.01 |
 |Trigger|     |
 |Precondition|Offline|
 |Postcondition|Changes gets stored in App|
@@ -35,7 +35,7 @@
 | Name  | Attach photographs to a record |
 | Actor(s)| Patient |
 | Description  | Patient can optionally add one or more photographs to a record of his/her |
-|Use Story| US 09.01.01 |
+|User Story| US 09.01.01 |
 |Trigger| add photo button    |
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in App|
@@ -51,7 +51,7 @@
 | Name  | The maximum number of photographs to a record |
 | Actor(s)| care provider |
 | Description  |  Patient can add at least 10 photographs to one record |
-|Use Story| US 09.01.02 |
+|User Story| US 09.01.02 |
 |Trigger| Over the limit    |
 |Precondition|The user has a record|
 |Postcondition|Changes gets stored in App|
@@ -67,7 +67,7 @@
 | Name | View attached photographs |
 |Actor(s)| Care provider or patient |
 | Description | Care provider or patient can view any photograph for a record |
-|Use Story| US 09.02.01 |
+|User Story| US 09.02.01 |
 |Trigger|   |
 |Precondition|The viewer is a registered user|
 |Postcondition|None|
@@ -83,7 +83,7 @@
 | Name | Photograph size constraint |
 |Actor(s)| System admin |
 | Description | System admin restricts photograph size to be under 65536 bytes |
-|Use Story| US 09.03.01 |
+|User Story| US 09.03.01 |
 |Trigger| Over the limit  |
 |Precondition|There is photo uploaded|
 |Postcondition|None|
@@ -102,7 +102,7 @@
 | Name | Specify geo locations |
 |Actor(s)| Patient |
 | Description | Patient can specify the geo-location of a record |
-|Use Story| US 10.01.01 |
+|User Story| US 10.01.01 |
 |Trigger| choose geo-location  |
 |Precondition|There is a record|
 |Postcondition|New data gets stored in App|
@@ -118,7 +118,7 @@
 | Name | View geo-locations |
 |Actor(s)| Care provider and patient |
 | Description | A care provider or patient can view the geo-location of a record |
-|Use Story| US 10.02.01 |
+|User Story| US 10.02.01 |
 |Trigger|click on a record   |
 |Precondition|There is a record|
 |Postcondition|None|
@@ -134,7 +134,7 @@
 | Name | View all geo-locations |
 |Actor(s)| Care provider and patient |
 | Description | A care provider or patient can view all geo-locations of records |
-|Use Story| US 10.03.01 |
+|User Story| US 10.03.01 |
 |Trigger| click on map option  |
 |Precondition|Records have geo-location|
 |Postcondition|None|
@@ -154,7 +154,7 @@
 | Name | Upload body location photos |
 |Actor(s)| Patient |
 | Description | A patient can upload at least two body location photos for each record |
-|Use Story| US 11.01.01 |
+|User Story| US 11.01.01 |
 |Trigger|upload photo   |
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in App|
@@ -170,7 +170,7 @@
 | Name | Body location references |
 |Actor(s)| Patient |
 | Description |As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo |
-|Use Story| US 11.02.01 |
+|User Story| US 11.02.01 |
 |Trigger| None  |
 |Precondition|The user is a patient|
 |Postcondition|None|
@@ -186,7 +186,7 @@
 | Name | Number of body locations |
 |Actor(s)| Patient |
 | Description | As a patient, I should be able to have at least 2 body location pictures |
-|Use Story| US 11.03.01 |
+|User Story| US 11.03.01 |
 |Trigger|None  |
 |Precondition|The user is a patient|
 |Postcondition|None|
@@ -202,7 +202,7 @@
 | Name | View body location photos |
 |Actor(s)| Patient |
 | Description | As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture |
-|Use Story| US 11.04.01 |
+|User Story| US 11.04.01 |
 |Trigger|photo click   |
 |Precondition|The user is a patient|
 |Postcondition|None|
