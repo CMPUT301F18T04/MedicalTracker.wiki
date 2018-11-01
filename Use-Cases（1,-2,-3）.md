@@ -15,7 +15,7 @@
 | Name  | Record patients problems |
 | Actor(s)| Patient |
 | Description  | The patients can change their title of problems, date information, the description of problems |
-|Use Story| US 01.01.01 |
+|User Story| US 01.01.01 |
 |Trigger|The user chooses to record problem |
 |Precondition| The patients has a problem in his body and they have their account  |
 |Postcondition| Data gets stored in the accounts |
@@ -29,7 +29,7 @@
 | Name  | Maximum characters in title |
 | Actor(s)| Patient |
 | Description  | The task title can only have at least 30 characters |
-|Use Story| US 01.01.02 |
+|User Story| US 01.01.02 |
 |Trigger| The user chooses to enter over 30 characters for title  |
 |Precondition| Title is entered |
 |Postcondition| None  |
@@ -43,7 +43,7 @@
 | Name  | Maximum characters in description |
 | Actor(s)| Patient |
 | Description  | The limit of words in description can only have at least 30 characters |
-|Use Story| US 01.01.03 |
+|User Story| US 01.01.03 |
 |Trigger| The user chooses to enter over 300 characters for description   |
 |Precondition| Description is entered |
 |Postcondition| None |
@@ -57,7 +57,7 @@
 | Name  | List problem and show the history |
 | Actor(s)| Patient |
 | Description  | Show the problem history that includes their titles, dates, number of records |
-|Use Story| US 01.02.01 |
+|User Story| US 01.02.01 |
 |Trigger| None |
 |Precondition| The user is a patient |
 |Postcondition| None |
@@ -71,7 +71,7 @@
 | Name  | Edit the problem to change data |
 | Actor(s)| Patient |
 | Description  | Edit details for list of the history problem |
-|Use Story| US 01.03.01 |
+|User Story| US 01.03.01 |
 |Trigger|The user chooses to edit details of a problem|
 |Precondition| There exists a problem to edit |
 |Postcondition| New changes gets stored in App |
@@ -85,7 +85,7 @@
 | Name  | delete the problem |
 | Actor(s)| patient |
 | Description  | delete a problem in history |
-|Use Story| US 01.04.01 |
+|User Story| US 01.04.01 |
 |Trigger| The user chooses to delete a problem |
 |Precondition| There is a problem to delete |
 |Postcondition| Data gets wiped from the App |
@@ -99,7 +99,7 @@
 | Name  | Add records in problems |
 | Actor(s)| Patient |
 | Description  | Add photo, location and comments in problems |
-|Use Story| US 01.05.01 |
+|User Story| US 01.05.01 |
 |Trigger|The user chooses to add records |
 |Precondition| The user is a patient|
 |Postcondition| New data gets stored in the App |
@@ -116,7 +116,7 @@
 | Name  | View all the records |
 | Actor(s)| Patient, Care provider |
 | Description  | Review the records include the title, description and photo etc... |
-|Use Story| US 02.01.01 |
+|User Story| US 02.01.01 |
 |Trigger| The user chooses to view records |
 |Precondition| There is a record to view |
 |Postcondition| None |
@@ -130,7 +130,7 @@
 | Name  | Add records |
 | Actor(s)| Patient |
 | Description  | Add the record in one problem |
-|Use Story| US 02.02.01 |
+|User Story| US 02.02.01 |
 |Trigger|The user chooses to add records |
 |Precondition| The user is a patient |
 |Postcondition| New data gets stored in the App |
@@ -144,7 +144,7 @@
 | Name  | Add records |
 | Actor(s)| Patient |
 | Description  | Getting a geo-location in adding the record |
-|Use Story| US 02.03.01 |
+|User Story| US 02.03.01 |
 |Trigger| The user chooses to have a geo-location for a record |
 |Precondition| The patient already filled the problem information and wants to add their location |
 |Postcondition| New data gets stored in App |
@@ -158,7 +158,7 @@
 | Name  | Add records about body location |
 | Actor(s)| Patient |
 | Description  | Add the record in their body location |
-|Use Story| US 02.04.01 |
+|User Story| US 02.04.01 |
 |Trigger|Add record button |
 |Precondition| Record button in the top right of main page |
 |Postcondition| New data gets stored in App |
@@ -172,7 +172,7 @@
 | Name  | Add records about body location |
 | Actor(s)| Patient |
 | Description  | Add the record that include the title and comment |
-|Use Story| US 02.05.01 |
+|User Story| US 02.05.01 |
 |Trigger| Add record button |
 |Precondition| Record button in the top right of main page |
 |Postcondition| New data gets stored in App |
@@ -186,7 +186,7 @@
 | Name  | Add records about body location |
 | Actor(s)| Patient |
 | Description  | Add the record that include the title and comment |
-|Use Story| US 02.06.01 |
+|User Story| US 02.06.01 |
 |Trigger| Add record button |
 |Precondition| Record button in the top right of main page |
 |Postcondition| New photo gets stored in App |
@@ -200,7 +200,7 @@
 | Name  | Add records about body location |
 | Actor(s)| Care provider |
 | Description  | Add the new comment record for patients |
-|Use Story| US 02.07.01 |
+|User Story| US 02.07.01 |
 |Trigger| Add button |
 |Precondition| In the history thumbnail rows |
 |Postcondition| New data gets stored in App |
@@ -214,7 +214,7 @@
 | Name  | Records has a timestamp |
 | Actor(s)| Patients |
 | Description  | Add record it will get a time automatically |
-|Use Story| US 02.08.01 |
+|User Story| US 02.08.01 |
 |Trigger| Add button |
 |Precondition| In the history thumbnail rows |
 |Postcondition| Timestamp gets stored in App |
@@ -228,7 +228,7 @@
 | Name  | Get some method to make my photo |
 | Actor(s)| Patients |
 | Description  | Some method/Hints of helping User to take consistent photos in order to convenient for doctor to see |
-|Use Story| US 02.09.01 |
+|User Story| US 02.09.01 |
 |Trigger| The mention "?" signal|
 |Precondition| The patients already filled all other information about their problem |
 |Postcondition| The photo saved in the App |
@@ -245,7 +245,7 @@
 | Name  | User-id is unique |
 | Actor(s)| Patients |
 | Description  | A profile with a unique user-id and my contact information in patients |
-|Use Story| US 03.01.01 |
+|User Story| US 03.01.01 |
 |Trigger| Login or signup |
 |Precondition| The use is patient |
 |Postcondition| None |
@@ -259,7 +259,7 @@
 | Name  | Check the limit of user-id |
 | Actor(s)| Patients |
 | Description  | The minimum user-id to be at least 8 characters |
-|Use Story| US 03.01.02 |
+|User Story| US 03.01.02 |
 |Trigger| Signup |
 |Precondition| The user is a patient |
 |Postcondition| Button and over limit |
@@ -273,7 +273,7 @@
 | Name  | Contact information |
 | Actor(s)| Patients |
 | Description  | Contact information to include an email address and a phone number |
-|Use Story| US 03.01.03 |
+|User Story| US 03.01.03 |
 |Trigger| Login or signup |
 |Precondition| Login or signup page |
 |Postcondition| None |
@@ -287,7 +287,7 @@
 | Name  | Edit the contact information |
 | Actor(s)| Patients |
 | Description  | Edit the contact information in my profile |
-|Use Story| US 03.02.01 |
+|User Story| US 03.02.01 |
 |Trigger| Profile |
 |Precondition| The right sliding bar |
 |Postcondition| New edits gets stored in App |
@@ -301,7 +301,7 @@
 | Name  | Retrieve information |
 | Actor(s)| Patients, Care provider |
 | Description  | People can retrieve their information in any time. |
-|Use Story| US 03.03.01 |
+|User Story| US 03.03.01 |
 |Trigger| Profile |
 |Precondition| A username is shown |
 |Postcondition| None |
