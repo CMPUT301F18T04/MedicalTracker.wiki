@@ -30,7 +30,7 @@ Project Part 1 has been completed on Oct.12
 1. Finished the final version of the release plan.
 2. Finished the user interface and storyboard.
 3. Added the glossary and information resources to Wiki.
-4. Review the Wiki page and final checking.
+4. Reviewed the Wiki page and final checking.
 5. Added contributions of each team member.
 
 ## Oct.22   Project Part 2 Finish and Due
