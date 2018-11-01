@@ -25,4 +25,11 @@
 * [Information Sources](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Information-Sources)
 * [License](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/License)
 <br/>
+
+
+**Project Part 3 Requirements:**
+* Unit Testing
+* [UML Diagram](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/UML-Diagram)
 <br/>
+<br/>
+
