@@ -17,9 +17,9 @@
 | Description  | The patients can change their title of problems, date information, the description of problems |
 |User Story| US 01.01.01 |
 |Trigger|The user chooses to record problem |
-|Precondition| The patients has a problem in his body and they have their account  |
-|Postcondition| Data gets stored in the accounts |
-|Basic Flow|  1. Patients login their accounts <br/>    2.it goes the main manual and chooses add image   <br/> 3. Patient can input the title/ date/ brief description about their problem <br/>   4. Patient confirms and the problem is stored in an database.|
+|Precondition| The user is a petient  |
+|Postcondition| Data gets stored in the App|
+|Basic Flow|  1. The user chooses the record problem option <br/>    2.The choice takes the user to another page to record   <br/> |
 
 * As a patient, I want the maximum length of the task title to be at least 30 characters.
 
