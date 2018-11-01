@@ -18,4 +18,4 @@
 |Keyword|Words that the user can type into the search bar and get certain results back.|
 |Comment|Words that the doctor will give for a patient's record.|
 |Problem| A collection of a patient's record.|
-|Record| A record belongs to a problem. A record contains details of a problem.|
+|Record| A record contains tracking details of a problem.|
