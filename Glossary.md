@@ -8,6 +8,7 @@
 |Body Location| A location on the users' body that needs checking.  |
 |Care providers| Same meaning with Doctor.      |
 |Comment|Words that the doctor will give for a patient's record.|
+|Doctor| A doctor can take care of some patients.    |
 |Doctor Page| The page that shows a list of a patient's doctors.    |
 |Gallery Page| The page contains all photos of a patient.    |
 |GPS Location| Geographic location retrieved for a user's record. |
@@ -15,6 +16,7 @@
 |Keyword|Words that the user can type into the search bar and get certain results back.|
 |Login Page| The page that used to login.    |
 |Main Page| The first page after login. The main page contains navigation of other pages.    |
+|Patient | A patient can add a problem, record some details in a problem.  |
 |Password  | Used to log in with UserName together.  |
 |Photo| An image that the user chooses to upload to the App to indicate a health problem.|
 |Problem| A collection of a patient's record.|
