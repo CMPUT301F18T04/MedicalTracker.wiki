@@ -14,7 +14,7 @@
 | Name  | Search records based on keywords  |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can use keywords to search <br/> through all records |
-|Use Story| US 04.01.01 |
+|User Story| US 04.01.01 |
 |Trigger|The user chooses to search by keywords |
 |Precondition| The user enters keywords  |
 |Postcondition| None |
@@ -30,7 +30,7 @@
 | Name   | Search records based on geo-location |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can geo-location to search <br/> through all records |
-|Use Story| US 04.02.01 |
+|User Story| US 04.02.01 |
 |Trigger| The user chooses to search by geo-location    |
 |Precondition|The user selects geo-location   |
 |Postcondition| None |
@@ -46,7 +46,7 @@
 | Name  | Search records based on body-location |
 | Actor(s)| patient, care provider |
 | Description  |  Both Patient and care providers <br/> can body-location to search <br/> through all records |
-|Use Story| US 04.03.01 |
+|User Story| US 04.03.01 |
 |Trigger| The user chooses to search by body-location    |
 |Precondition| The user selects body-location |
 |Postcondition| None |
@@ -65,7 +65,7 @@
 | Name   |View patients   |
 | Actor(s)| Care provider  |
 | Description  | The user can view the list of patients assigned <br/> to him/her.  |
-|Use Story| 06.01.01    |
+|User Story| 06.01.01    |
 |Trigger|  None   |
 |Precondition| The user is a care provider  |
 |Postcondition| None |
@@ -84,7 +84,7 @@
 | Name   | Add patients  |
 | Actor(s)| Care provider  |
 | Description  | The user can add patients assigned to him/her. |
-|Use Story| 07.01.01    |
+|User Story| 07.01.01    |
 |Trigger| The user chooses to add patients |
 |Precondition| The user is a care provider  |
 |Postcondition| The App updates the data of patients |
@@ -100,7 +100,7 @@
 | Name   | Browse problems  |
 | Actor(s)| Care provider  |
 | Description  | The user can browse all of patients' problems. |
-|Use Story| 07.01.02    |
+|User Story| 07.01.02    |
 |Trigger| The user chooses to browse patient's problems  |
 |Precondition| The use is a care provider  |
 |Postcondition| None |
@@ -116,7 +116,7 @@
 | Name   | Add comments  |
 | Actor(s)| Care provider  |
 | Description  | The user can add comments to records of his/her patient. |
-|Use Story| 07.01.03  |
+|User Story| 07.01.03  |
 |Trigger| The user chooses to make a comment on the patients' problems   |
 |Precondition| The use is a care provider   |
 |Postcondition| The App stores the updated comments from user |
