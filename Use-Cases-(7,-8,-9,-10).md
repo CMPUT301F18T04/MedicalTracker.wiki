@@ -49,7 +49,7 @@
 |:-------|:------------|
 | ID  | 8.2 |
 | Name  | The maximum number of photographs to a record |
-| Actor(s)| care provider |
+| Actor(s)| Care provider |
 | Description  |  Patient can add at least 10 photographs to one record |
 |User Story| US 09.01.02 |
 |Trigger| Over the limit    |
