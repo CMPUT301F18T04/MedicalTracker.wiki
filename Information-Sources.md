@@ -25,5 +25,5 @@ Accessed on 19/10/2018
 
 **Code Resources:**
 <br/>
+Jest Android Jar 2.0.1
 * https://mvnrepository.com/artifact/io.searchbox/jest-droid/2.0.1
-License: The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt
