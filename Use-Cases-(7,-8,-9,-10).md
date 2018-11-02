@@ -121,7 +121,7 @@
 |User Story| US 10.02.01 |
 |Trigger|click on a record   |
 |Precondition|There is a record|
-|Postcondition|None|
+|Postcondition|The locations are displayed|
 |Basic Flow| 1. User presses geo-location button on record detail page <br/> 2. App displays the geo-location on a map |
 
 <br/>
@@ -137,7 +137,7 @@
 |User Story| US 10.03.01 |
 |Trigger| click on map option  |
 |Precondition|Records have geo-location|
-|Postcondition|None|
+|Postcondition|The locations are displayed|
 |Basic Flow| 1. User click a view_all_locations button on the map <br/> 2. App displays all geo-locations of records on the map |
 
 <br/>
@@ -173,7 +173,7 @@
 |User Story| US 11.02.01 |
 |Trigger| None  |
 |Precondition|The user is a patient|
-|Postcondition|None|
+|Postcondition|The body location is indeed a reference|
 |Basic Flow| 1. When user add a new record, he/she is required to add body location photos |
 
 <br/>
@@ -189,7 +189,7 @@
 |User Story| US 11.03.01 |
 |Trigger|None  |
 |Precondition|The user is a patient|
-|Postcondition|None|
+|Postcondition|There are at least two body location photos|
 |Basic Flow| 1. Upload photos <br/> 2. User should be able to add 2+ body location photos for each record |
 
 <br/>
@@ -205,7 +205,7 @@
 |User Story| US 11.04.01 |
 |Trigger|photo click   |
 |Precondition|The user is a patient|
-|Postcondition|None|
+|Postcondition|The body location photo is indeed displayed|
 |Basic Flow| 1. User presses body location photos photos in record detail page <br/> 2. App displays the body location photos with a clear indicator of a point |
 
 <br/><br/>
