@@ -10,3 +10,12 @@ Everyone joins this organization.
 |Xinyang Li|Finished Use Case (1, 2, 3)|
 |Zhonghao Lu|Finished Use Case (7, 8, 9, 10)|
 |Qiaoyan Zhang|Finished User Interface StoryBoard|
+## Project Part 3
+| Team Member  | Contributions  |
+|:-------|:------------|
+|Jingyuan Ma|Finished a part of unit test. |
+|Devin Dai|Finished UML diagram.|
+|Yuan Wang|Finished a part of unit test.|
+|Xinyang Li|Finished UML diagram.|
+|Zhonghao Lu|Finished a part of unit test.|
+|Qiaoyan Zhang|Finished a part of unit test.|
