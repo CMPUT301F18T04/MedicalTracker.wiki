@@ -146,9 +146,9 @@
 | Description  | Getting a geo-location in adding the record |
 |User Story| US 02.03.01 |
 |Trigger| The user chooses to have a geo-location for a record |
-|Precondition| The patient already filled the problem information and wants to add their location |
-|Postcondition| New data gets stored in App |
-|Basic Flow|  1. In the history thumbnail rows   <br/>    2. Press record button it will go to the record page  <br/>   3. You can press location. <br/> 4. It will show a map(same as google map), if the location is not correct, you can enter a correct location by hand-type. <br/> 5.It will return to the record page and it will already added <br/> 6.When you finished, press the confirm button to go back to the main page|
+|Precondition| There is a problem for adding location |
+|Postcondition| New data gets stored in the App |
+|Basic Flow|  1. The user adds a problem <br/>    2. The user chooses the add location option   <br/>|
 
 * As a patient, records can have a body location.
 
@@ -159,10 +159,10 @@
 | Actor(s)| Patient |
 | Description  | Add the record in their body location |
 |User Story| US 02.04.01 |
-|Trigger|Add record button |
-|Precondition| Record button in the top right of main page |
-|Postcondition| New data gets stored in App |
-|Basic Flow|  1. In the history thumbnail rows   <br/>    2. Press record button it will go to the record page  <br/>   3. You can add the body location to press body dolls <br/> 4. If finished, press the confirm button to go back to the main page|
+|Trigger|The user chooses to add body location |
+|Precondition| There exists a record to add body location to |
+|Postcondition| New data gets stored in the App |
+|Basic Flow|  1. The user adds a record<br/>    2. The user chooses the add body location option  <br/>|
 
 * As a patient, records can have a title and comment.
 
@@ -173,10 +173,10 @@
 | Actor(s)| Patient |
 | Description  | Add the record that include the title and comment |
 |User Story| US 02.05.01 |
-|Trigger| Add record button |
-|Precondition| Record button in the top right of main page |
-|Postcondition| New data gets stored in App |
-|Basic Flow|  1. In the history thumbnail rows   <br/>    2. Press record button it will go to the record page  <br/>   3. You can add the title and comment about your problem <br/> 4. If finished, press the confirm button to go back to the main page|
+|Trigger| The user chooses to add records |
+|Precondition| The user is a patient |
+|Postcondition| New data gets stored in the App |
+|Basic Flow|  The user chooses add record option|
 
 * As a patient, records can have a photo.
 
@@ -187,10 +187,10 @@
 | Actor(s)| Patient |
 | Description  | Add the record that include the title and comment |
 |User Story| US 02.06.01 |
-|Trigger| Add record button |
-|Precondition| Record button in the top right of main page |
-|Postcondition| New photo gets stored in App |
-|Basic Flow|  1. In the history thumbnail rows   <br/>    2. Press record button it will go to the record page  <br/>   3. You can see a camera button and press it <br/> 4. It will go to take picture, you can press yes than go back to the record <br/> 5. It will go back to the record page and if your confirm, it will go to history and show it in the main page.|
+|Trigger| The user chooses to add records |
+|Precondition| The user is a patient |
+|Postcondition| New photo gets stored in the App |
+|Basic Flow|  1. The user chooses add record option <br/> 2. The user chooses upload a photo option|
 
 * As care provider, I want to add new comment records to a problem for my patients.
 
@@ -201,10 +201,10 @@
 | Actor(s)| Care provider |
 | Description  | Add the new comment record for patients |
 |User Story| US 02.07.01 |
-|Trigger| Add button |
-|Precondition| In the history thumbnail rows |
-|Postcondition| New data gets stored in App |
-|Basic Flow|  1. In the history thumbnail rows, you can see a add button   <br/>    2. Press add button it will go to the add information page  <br/>   3. You can see all the information about the patients <br/> 4. It has a comment multiple text view, you can add comments in here <br/> 5. When you finished, press confirm button and Then go back to the main page.|
+|Trigger| The user wishes to add a comment  |
+|Precondition| The user is a care-provider |
+|Postcondition| New data gets stored in the App |
+|Basic Flow|  1. The user checksout a record <br/> 2. The user chooses the add comment option|
 
 * As a patient, records have a timestamp.
 
@@ -215,10 +215,10 @@
 | Actor(s)| Patients |
 | Description  | Add record it will get a time automatically |
 |User Story| US 02.08.01 |
-|Trigger| Add button |
-|Precondition| In the history thumbnail rows |
-|Postcondition| Timestamp gets stored in App |
-|Basic Flow|  1. In the history thumbnail rows, you can see a add record button   <br/>    2. Press add record button it will go to the record page  <br/>   3. You can see all the information of you <br/> 4. When you add or change the record it will automatically get a record time <br/> 5. When you finished, press confirm button and Then go back to the main page.|
+|Trigger| The user wishes to add a record |
+|Precondition| A record is added by the user who is a patient |
+|Postcondition| Timestamp gets stored in the App |
+|Basic Flow|  The user chooses add record option|
 
 * As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
 
@@ -232,7 +232,7 @@
 |Trigger| The mention "?" signal|
 |Precondition| The patients already filled all other information about their problem |
 |Postcondition| The photo saved in the App |
-|Basic Flow|  1.  When you take the photo in record page, press the camera button  <br/>    2. It will start to take photo, but in the top you can see a "?" signal  <br/>   3. Press "?", it will give some Hints to tell you some methods about how to take a clearly photo  <br/> 4. When you finished, press add button, then it will stored in App|
+|Basic Flow|  1.  The user chooses photo taking option in the record page  <br/>    2. The user can then pull up gallery to show multiple photos for showing progression|
 <br/>
 
 **3. User Profile**
@@ -246,10 +246,10 @@
 | Actor(s)| Patients |
 | Description  | A profile with a unique user-id and my contact information in patients |
 |User Story| US 03.01.01 |
-|Trigger| Login or signup |
-|Precondition| The use is patient |
-|Postcondition| None |
-|Basic Flow|  1. When you has a account you can login   <br/>    2. If you do not have account press the signup  <br/>   3. During the signup, it has a lots of information that you need to fill <br/> 4. The user-id is unique and it is automatically check |
+|Trigger| The user signs up for an account|
+|Precondition| The person wishes to become a user(patient) of the App |
+|Postcondition| A unique id for that user is stored in the App |
+|Basic Flow|  1. The user chooses to sign up for an account <br/> 2. The user successfully sign up for an account  |
 
 * As a patient, I want the minimum user-id to be at least 8 characters.
 
@@ -260,10 +260,10 @@
 | Actor(s)| Patients |
 | Description  | The minimum user-id to be at least 8 characters |
 |User Story| US 03.01.02 |
-|Trigger| Signup |
+|Trigger| The user is signing up for an account |
 |Precondition| The user is a patient |
-|Postcondition| Button and over limit |
-|Basic Flow|  1. When you signup the account, the new signup page include the user-id <br/>    2. When you fill the user-id, it will tell you if it is suitable. <br/>   3. If the value is not get 8 character, it will show that it is too low <br/> 4. When you fill all the information, press confirm the you will login |
+|Postcondition| Error message if it's over limit |
+|Basic Flow| 1. The user chooses to sign up for an account <br/> 2. The user is in the process of entering user id|
 
 * As a patient, I want the contact information to include an email address and a phone number.
 
@@ -275,9 +275,9 @@
 | Description  | Contact information to include an email address and a phone number |
 |User Story| US 03.01.03 |
 |Trigger| Login or signup |
-|Precondition| Login or signup page |
+|Precondition| The user is Logining in or signing up|
 |Postcondition| None |
-|Basic Flow|  1. When you signup the accounts, it will show the fill information page   <br/>    2. In this page, you can fill all the information and the phone and email is required  <br/>   3. If you don't have those two, the system cannot confirm <br/> 4. When you finished, press confirm and it will login |
+|Basic Flow|  1. The user is in the account detail page  <br/>    2. The App will command the user to enter email address and phone number    |
 
 * As a patient, I want to edit the contact information in my profile.
 
@@ -288,10 +288,10 @@
 | Actor(s)| Patients |
 | Description  | Edit the contact information in my profile |
 |User Story| US 03.02.01 |
-|Trigger| Profile |
-|Precondition| The right sliding bar |
-|Postcondition| New edits gets stored in App |
-|Basic Flow|  1. In the right siding bar, it has a profile   <br/>    2. Press the profile, you can saw the information about you  <br/>   3. You can change it  <br/> 4. When you finish, press the confirm <br/> 5. It will save and go back to the main page. |
+|Trigger| The user chooses to edit the contact information page |
+|Precondition| The person must be a registered user of the App |
+|Postcondition| New edits gets stored in the App |
+|Basic Flow|  1. The user is in the account detail page  <br/>    2. The user changes the information that they wish to change <br/> 3. The user confirms all the changes |
 
 * As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
@@ -302,7 +302,7 @@
 | Actor(s)| Patients, Care provider |
 | Description  | People can retrieve their information in any time. |
 |User Story| US 03.03.01 |
-|Trigger| Profile |
+|Trigger| The user wishes to see the contact information of a user |
 |Precondition| A username is shown |
 |Postcondition| None |
-|Basic Flow|  1.  In the right siding bar, it has a profile   <br/>    2. Press the profile, you can saw the information about you and your doctor  <br/>   3. you can have change your information but you can not change the doctor information <br/> 4. You only have the power to see the information about your doctor that includes the email and name of your doctor <br/>  5. You also can go back to the main page|
+|Basic Flow|  1.  The user looks for a user <br/> 2. The user can chooses the user that they wish to see the contact information of|
