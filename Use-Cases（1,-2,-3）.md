@@ -16,8 +16,8 @@
 | Actor(s)| Patient |
 | Description  | The patients can change their title of problems, date information, the description of problems |
 |User Story| US 01.01.01 |
-|Trigger|The user chooses to record problem |
-|Precondition| The user is a petient  |
+|Trigger|The user has an account |
+|Precondition| The user is a patient  |
 |Postcondition| Data gets stored in the App|
 |Basic Flow|  1. The user chooses the record problem option <br/>    2.The choice takes the user to another page to record   <br/> |
 
@@ -32,7 +32,7 @@
 |User Story| US 01.01.02 |
 |Trigger| The user chooses to enter over 30 characters for title  |
 |Precondition| Title is entered |
-|Postcondition| None  |
+|Postcondition| Title within the limit is stored in the App  |
 |Basic Flow|  1. The user fills in title  <br/>   2. Error message occurs if it is over 30 characters <br/> |
 
 * As a patient, I want the maximum length of the task description to be at least 300 characters.
