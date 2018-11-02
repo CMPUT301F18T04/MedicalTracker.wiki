@@ -36,7 +36,7 @@
 | Actor(s)| Patient |
 | Description  | Patient can optionally add one or more photographs to a record of his/her |
 |User Story| US 09.01.01 |
-|Trigger| add photo button    |
+|Trigger| The user wishes to add a photo  |
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in App|
 |Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edit button on the record details page <br/> 3. User presses addPhoto button to open camera <br/> 4. User presses shot button to take a picture <br/> 5. User presses confirm button in preview page to save the photograph and jump to <br/> record detail activity or presses cancel button in preview page to open the camera again |
@@ -53,8 +53,8 @@
 | Description  |  Patient can add at least 10 photographs to one record |
 |User Story| US 09.01.02 |
 |Trigger| Over the limit    |
-|Precondition|The user has a record|
-|Postcondition|Changes gets stored in App|
+|Precondition|The user has a record to add photo to|
+|Postcondition|Changes gets stored in the App|
 |Basic Flow|  1. In the record detail page, remind the user that how many more photographs she/he can added  <br/> 2. If the number of photographs of the record is equal to the limitation, remind the user to <br/> delete photos before he/she added photos |
 
 <br/>
@@ -87,7 +87,7 @@
 |Trigger| Over the limit  |
 |Precondition|There is photo uploaded|
 |Postcondition|None|
-|Basic Flow| 1.User presses confirm button in preview page <br/>2. The app checks if the photograph's size is over <br/> 65536 bytes and if so, adjust the size of the preview page |
+|Basic Flow| 1.User confirms in the preview page <br/>2. The app checks if the photograph's size is over the limit<br/> 65536 bytes and if so, adjust the size of the preview page |
 <br/>
 
 **9. Geo-location and Maps**
@@ -103,7 +103,7 @@
 |Actor(s)| Patient |
 | Description | Patient can specify the geo-location of a record |
 |User Story| US 10.01.01 |
-|Trigger| choose geo-location  |
+|Trigger| The user chooses to add a geo-location  |
 |Precondition|There is a record|
 |Postcondition|New data gets stored in App|
 |Basic Flow| 1. User presses GPS location button in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geo-location on the map <br/> 4. User presses the confirm button to add the geo-location |
