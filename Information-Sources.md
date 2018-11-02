@@ -27,4 +27,4 @@ Accessed on 19/10/2018
 <br/>
 
 * Jest Android Jar 2.0.1
-https://mvnrepository.com/artifact/io.searchbox/jest-droid/2.0.1
+https://github.com/searchbox-io/Jest
