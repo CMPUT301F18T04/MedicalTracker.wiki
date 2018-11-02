@@ -2,6 +2,20 @@
 * This page will be updated as the project progresses.
 <br/>
 
+**Possible Competitor:**
+<br/>
+
+|  |  |
+|:------|:---------| 
+|Application Name| Epocrates |
+|Product Sources|https://www.capterra.com/p/81890/Epocrates/  <br/> https://www.epocrates.com/|
+|Differences between Epocrates and MedicalTracker| 1. Users can receive direct feedback from their corresponding care-provider <br/> 2. Users are able to log their problems and upload photos for their care-providers to analyze <br/> 3. The built-in GPS is able to locate where users recorded their problems in case of an emergency|
+
+
+<br/>
+
+
+
 **Use Case Resources:**
 <br/>
 * https://ibimapublishing.com/articles/JSCCRM/2017/291331/ <br/>
