@@ -17,7 +17,7 @@
 |User Story| US 04.01.01 |
 |Trigger|The user chooses to search by keywords |
 |Precondition| The user enters keywords  |
-|Postcondition| None |
+|Postcondition| The corresponding results are displayed |
 |Basic Flow|  1. The user can enter keywords in search bar <br/>    2. The User chooses to search   <br/> 3. Screen returns a list of all records/problems containing the keywords|
 
 <br/>
@@ -33,7 +33,7 @@
 |User Story| US 04.02.01 |
 |Trigger| The user chooses to search by geo-location    |
 |Precondition|The user selects geo-location   |
-|Postcondition| None |
+|Postcondition| The corresponding results are displayed |
 |Basic Flow|  1. The user chooses Geo-location for searching <br/>   2. Screen returns a list of all records/problems near that geo-location|
 
 <br/>
@@ -49,7 +49,7 @@
 |User Story| US 04.03.01 |
 |Trigger| The user chooses to search by body-location    |
 |Precondition| The user selects body-location |
-|Postcondition| None |
+|Postcondition| The corresponding results are displayed |
 |Basic Flow|  1. The user chooses body-location for searching <br/>    2. Screen returns a list of all records/problems near that body-location|
 <br/>
 <br/>
@@ -66,9 +66,9 @@
 | Actor(s)| Care provider  |
 | Description  | The user can view the list of patients assigned <br/> to him/her.  |
 |User Story| 06.01.01    |
-|Trigger|  None   |
+|Trigger|  The care provider wishes to see the list of patients   |
 |Precondition| The user is a care provider  |
-|Postcondition| None |
+|Postcondition| The list of patients is displayed |
 |Basic Flow| The list view of patients will displayed on the main page <br/> for care providers |
 <br/>
 <br/>
@@ -103,7 +103,7 @@
 |User Story| 07.01.02    |
 |Trigger| The user chooses to browse patient's problems  |
 |Precondition| The use is a care provider  |
-|Postcondition| None |
+|Postcondition| The problems are displayed |
 |Basic Flow| 1. The user chooses the patient's name <br/> 2. The choice takes the user to another page <br/> 3. The new page displays a list of the selected patient's records/problems |
 
 <br/>
