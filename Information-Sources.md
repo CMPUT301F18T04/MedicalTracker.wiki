@@ -25,5 +25,6 @@ Accessed on 19/10/2018
 
 **Code Resources:**
 <br/>
-Jest Android Jar 2.0.1
-* https://mvnrepository.com/artifact/io.searchbox/jest-droid/2.0.1
+
+* Jest Android Jar 2.0.1
+https://mvnrepository.com/artifact/io.searchbox/jest-droid/2.0.1
