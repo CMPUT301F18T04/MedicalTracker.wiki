@@ -12,14 +12,14 @@
 |   |   |
 |:-------|:------------|
 | ID  | 7.1 |
-| Name  | View patients assigned to  |
-| Actor(s)| Care provider |
-| Description  | Care providers can view patients he/she is assigned to      |
+| Name  | Offline operation  |
+| Actor(s)| Patient |
+| Description  | Patient can add or edit problems/records offline and synchronize changes. |
 |User Story| US 08.01.01 |
 |Trigger| The user wishes to add or edit offline    |
 |Precondition|Offline|
 |Postcondition|Changes gets stored in App|
-|Basic Flow|  1. The user logs in  <br/>    2. A list of patients is shown |
+|Basic Flow|  1. When the MedicalTracker app is offline, the user adds/edits problems/records   <br/>    2. All changes are saved <br/> 3. When the MedicalTracker app is online, all changes are synchronized automaticlly |
 
 <br/>
 
