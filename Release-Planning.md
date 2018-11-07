@@ -76,7 +76,7 @@ Project Part 1 has been completed on Oct.12
 |---|:-----:| :--------: |:----------:|:---:|
 |01| User Profile | 03.01.01 ~  03.03.01| Nov.5|<ul><li>- [x] Finish|
 |02| Task Basics | 01.01.01 ~  01.05.01| Nov.7|<ul><li>- [x] Finish|
-|03| Record Details | 02.01.01 ~  02.10.01| Nov.8|<ul><li>- [x] Finish|
+|03| Record Details | 02.01.01 ~  02.10.01| Nov.8|<ul><li>- [ ] Finish|
 
 ## Nov.9
 | # | Title | User Story | Finish Date | Status |
