@@ -67,16 +67,16 @@ Project Part 1 has been completed on Oct.12
 ## Nov.3   (Part 4 first meeting)
 | # | Task | Finish Date | Status |
 |---|:-----:| :--------:|:---:|
-|01| Address the feedback of project 3 from TA | Nov.3|<ul><li>- [ ] Finish|
-|02|Discuss the codes testing and test cases | Nov.3|<ul><li>- [ ] Finish|
-|03| Discuss the object-oriented design | Nov.3|<ul><li>- [ ] Finish|
-|04| Delivery all tasks |Nov.3|<ul><li>- [ ] Finish|
+|01| Address the feedback of project 3 from TA | Nov.3|<ul><li>- [x] Finish|
+|02|Discuss the codes testing and test cases | Nov.3|<ul><li>- [x] Finish|
+|03| Discuss the object-oriented design | Nov.3|<ul><li>- [x] Finish|
+|04| Delivery all tasks |Nov.3|<ul><li>- [x] Finish|
 ## Nov.4
 | # | Title | User Story | Finish Date | Status |
 |---|:-----:| :--------: |:----------:|:---:|
-|01| User Profile | 03.01.01 ~  03.03.01| Nov.5|<ul><li>- [ ] Finish|
-|02| Task Basics | 01.01.01 ~  01.05.01| Nov.7|<ul><li>- [ ] Finish|
-|03| Record Details | 02.01.01 ~  02.10.01| Nov.8|<ul><li>- [ ] Finish|
+|01| User Profile | 03.01.01 ~  03.03.01| Nov.5|<ul><li>- [x] Finish|
+|02| Task Basics | 01.01.01 ~  01.05.01| Nov.7|<ul><li>- [x] Finish|
+|03| Record Details | 02.01.01 ~  02.10.01| Nov.8|<ul><li>- [x] Finish|
 
 ## Nov.9
 | # | Title | User Story | Finish Date | Status |
