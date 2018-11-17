@@ -88,10 +88,10 @@ Project Part 1 has been completed on Oct.12
 ## Nov.13
 | # | Title | User Story | Finish Date | Status |
 |---|:-----:| :--------: |:----------:|:---:|
-|01| Offline Behavior | 08.01.01| Nov.14|<ul><li>- [ ] Finish|
-|02| Photographs | 09.01.01 ~ 09.03.01| Nov.15|<ul><li>- [ ] Finish|
-|03| Geolocation and Maps | 10.01.01 ~  10.03.01| Nov.16|<ul><li>- [ ] Finish|
-|04| Body-locations | 11.01.01 ~  11.04.01| Nov.17|<ul><li>- [ ] Finish|
+|01| Offline Behavior | 08.01.01| Nov.14|<ul><li>- [x] Finish|
+|02| Photographs | 09.01.01 ~ 09.03.01| Nov.15|<ul><li>- [x] Finish|
+|03| Geolocation and Maps | 10.01.01 ~  10.03.01| Nov.16|<ul><li>- [x] Finish|
+|04| Body-locations | 11.01.01 ~  11.04.01| Nov.17|<ul><li>- [x] Finish|
 
 ## Nov.18
 | # | Task | Finish Date | Status |
