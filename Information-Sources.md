@@ -26,5 +26,26 @@ Accessed on 19/10/2018
 **Code Resources:**
 <br/>
 
-* Jest Android Jar 2.0.1
+* Jest Android Jar 2.0.1: 
 https://github.com/searchbox-io/Jest
+
+* Alert Dialogues:
+<br/>https://developer.android.com/reference/android/app/Dialog
+<br/>https://developer.android.com/guide/topics/ui/dialogs#java
+<br/>https://www.tutorialspoint.com/android/android_alert_dialoges.htm
+<br/>https://www.mkyong.com/android/android-prompt-user-input-dialog-example/
+
+* Context Menu:
+<br/> https://developer.android.com/reference/android/view/ContextMenu
+
+* Java HashMap:
+<br/> https://courses.cs.washington.edu/courses/cse341/98au/java/jdk1.2beta4/docs/api/java/util/HashMap.html
+
+* ElasticSearch:
+<br/> https://github.com/watts1/lonelyTwitter/tree/lab5/app/src/main/java/ca/ualberta/cs/lonelytwitter
+
+
+
+
+
+
