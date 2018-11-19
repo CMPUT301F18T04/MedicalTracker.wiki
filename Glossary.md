@@ -15,6 +15,7 @@
 |Information Page| The page contains details of a specific account.    |
 |Keyword|Words that the user can type into the search bar and get certain results back.|
 |Login Page| The page that used to login.    |
+|Logout| Logout of the current user's account.    |
 |Main Page| The first page after login. The main page contains navigation of other pages.    |
 |Patient | A patient can add a problem, record some details in a problem.  |
 |Password  | Used to log in with UserName together.  |
@@ -22,7 +23,8 @@
 |Problem| A collection of a patient's record.|
 |Profile| User's profile contains something that allows the user to modify. |
 |Record| A record contains tracking details of a problem.|
-|Register Page| The page that used to register a new account.    |
+|Register Page| The page that is used to register a new account.    |
+|Setting Page| The page that is for changing the language and password.  |
 |Sign Up| The process of creating a new user account for the patient or doctor. Once the user account created, they can log in the medical tracker system |
 |Timestamp| A record of time of when a photo uploaded to the App is taken.|
 |User  | The person who is using our application. |
