@@ -61,7 +61,7 @@
 |Trigger| None |
 |Precondition| The user is a patient |
 |Postcondition| None |
-|Basic Flow|  1. The list is displayed on the main page|
+|Basic Flow|  1. The list is displayed on the main page  <br/>  2. pressing the list, return to a more information page|
 
 * As a patient, I want to edit the details for any one of my problems.
 
@@ -75,7 +75,7 @@
 |Trigger|The user chooses to edit details of a problem|
 |Precondition| There exists a problem to edit |
 |Postcondition| New changes gets stored in App |
-|Basic Flow|  1. The user chooses a problem to edit   <br/>    2. The choice will take the user to a different page for editing|
+|Basic Flow|  1. The user chooses a problem to edit   <br/>    2. pressing the list for a longtime, it has edit option|
 
 * As a patient, I want to delete a problem of mine.
 
@@ -89,7 +89,7 @@
 |Trigger| The user chooses to delete a problem |
 |Precondition| There is a problem to delete |
 |Postcondition| Data gets wiped from the App |
-|Basic Flow|  1. The user chooses a problem to delete   <br/>    2. Confirm the deletion|
+|Basic Flow|  1. The user press the problem in the list for a longtime   <br/>    2. Then,it has edit or delete button  <br/> 3. press delete, it will show a information to mentioned if you want delete  <br/>  4. press yes|
 
 * As a patient I want to add records (photos, locations, comments) to problems.
 
@@ -277,7 +277,7 @@
 |Trigger| Login or signup |
 |Precondition| The user is Logining in or signing up|
 |Postcondition| None |
-|Basic Flow|  1. The user is in the account detail page  <br/>    2. The App will command the user to enter email address and phone number    |
+|Basic Flow|  1. The user is in the account detail page  <br/>    2. The App will command the user to enter email address and phone number in correct form   |
 
 * As a patient, I want to edit the contact information in my profile.
 
