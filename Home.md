@@ -31,5 +31,14 @@
 * Unit Testing
 * [UML Diagram](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/UML-Diagram)
 <br/>
+
+**Project Part 4 Requirements:**
+* Code Base of Prototype
+* App implementation
+* Code Documentation
+* Test Cases
+* Reuse Statement
+
+<br/>
 <br/>
 
