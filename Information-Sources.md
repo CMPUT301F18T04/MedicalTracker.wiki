@@ -27,22 +27,22 @@ Accessed on 19/10/2018
 <br/>
 
 * Jest Android Jar 2.0.1: 
-https://github.com/searchbox-io/Jest
+<br/> https://github.com/searchbox-io/Jest Accessed on 03/11/2018
 
 * Alert Dialogues:
-<br/>https://developer.android.com/reference/android/app/Dialog
-<br/>https://developer.android.com/guide/topics/ui/dialogs#java
-<br/>https://www.tutorialspoint.com/android/android_alert_dialoges.htm
-<br/>https://www.mkyong.com/android/android-prompt-user-input-dialog-example/
+<br/>https://developer.android.com/reference/android/app/Dialog Accessed on 18/11/2018
+<br/>https://developer.android.com/guide/topics/ui/dialogs#java Accessed on 18/11/2018
+<br/>https://www.tutorialspoint.com/android/android_alert_dialoges.htm Accessed on 18/11/2018
+<br/>https://www.mkyong.com/android/android-prompt-user-input-dialog-example/ Accessed on 18/11/2018
 
 * Context Menu:
-<br/> https://developer.android.com/reference/android/view/ContextMenu
+<br/> https://developer.android.com/reference/android/view/ContextMenu Accessed on 15/11/2018
 
 * Java HashMap:
-<br/> https://courses.cs.washington.edu/courses/cse341/98au/java/jdk1.2beta4/docs/api/java/util/HashMap.html
+<br/> https://courses.cs.washington.edu/courses/cse341/98au/java/jdk1.2beta4/docs/api/java/util/HashMap.html Accessed on 12/11/2018
 
 * ElasticSearch:
-<br/> https://github.com/watts1/lonelyTwitter/tree/lab5/app/src/main/java/ca/ualberta/cs/lonelytwitter
+<br/> https://github.com/watts1/lonelyTwitter/tree/lab5/app/src/main/java/ca/ualberta/cs/lonelytwitter Accessed on 12/11/2018
 
 
 
