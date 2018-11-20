@@ -112,4 +112,12 @@ Project Part 1 has been completed on Oct.12
 
 # Project Part 5 -- Final Prototype
 This section will be updated later in the project.
+
+## Nov.21   (Part 5 first meeting)
+| # | Task | Finish Date | Status |
+|---|:-----:| :--------:|:---:|
+|01| Address the feedback of project 4 from TA | Nov.21|<ul><li>- [ ] Finish|
+|02|Code Base of Prototype | Nov.21|<ul><li>- [ ] Finish|
+|03| Requirements Specification | Nov.21|<ul><li>- [ ] Finish|
+|04| Delivery all tasks |Nov.21|<ul><li>- [ ] Finish|
 <br/><br/>
