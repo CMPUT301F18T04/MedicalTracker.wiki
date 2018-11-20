@@ -20,6 +20,7 @@
 |Precondition|Offline|
 |Postcondition|Changes gets stored in App|
 |Basic Flow|  1. When the MedicalTracker app is offline, the user adds/edits problems/records   <br/>    2. All changes are saved <br/> 3. When the MedicalTracker app is online, all changes are synchronized automaticlly |
+|Exception|None|
 
 <br/>
 
@@ -40,6 +41,7 @@
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in App|
 |Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edits on the record details page <br/> 3. User chooses open camera option <br/> 4. User takes a picture <br/> 5. User confirms in preview page to save the photograph and jump to <br/> record detail activity or cancel in preview page to open the camera again |
+|Exception|None|
 
 <br/>
 
@@ -56,6 +58,7 @@
 |Precondition|The user has a record to add photo to|
 |Postcondition|Changes gets stored in the App|
 |Basic Flow|  1. In the record detail page, remind the user that how many more photographs she/he can added  <br/> 2. If the number of photographs of the record is equal to the limit, remind the user to <br/> delete photos before he/she adds photos |
+|Exception|None|
 
 <br/>
 
@@ -72,6 +75,7 @@
 |Precondition|The viewer is a registered user|
 |Postcondition| The corresponding photos are displayed|
 |Basic Flow| 1.User chooses a specific record <br/>2. The record details are shown and user presses on the thumbnail of photographs <br/> 3. All photographs of the record are shown |
+|Exception|None|
 
 <br/>
 
@@ -87,7 +91,8 @@
 |Trigger| Over the limit  |
 |Precondition|There is photo uploaded|
 |Postcondition|None|
-|Basic Flow| 1.User confirms in the preview page <br/>2. The app checks if the photograph's size is over the limit<br/> 65536 bytes and if so, adjust the size of the preview page |
+|Basic Flow| 1.User confirms in the preview page <br/> |
+|Exception|The app checks if the photograph's size is over the limit<br/> 65536 bytes and if so, adjust the size of the preview page|
 <br/>
 
 **9. Geo-location and Maps**
@@ -107,6 +112,7 @@
 |Precondition|There exists a record|
 |Postcondition|New data gets stored in the App|
 |Basic Flow| 1. User chooses GPS location option in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geo-location on the map <br/> 4. User confirms the addition of the geo-location |
+|Exception| None|
 
 <br/>
 
@@ -123,6 +129,7 @@
 |Precondition|There is a record|
 |Postcondition|The locations are displayed|
 |Basic Flow| 1. User chooses the geo-location option on record detail page <br/> 2. App displays the geo-location on a map |
+|Exception| None|
 
 <br/>
 
@@ -139,6 +146,7 @@
 |Precondition|There exists records of the patient|
 |Postcondition|The locations are displayed|
 |Basic Flow| 1. User chooses view_all_locations option on the map <br/> 2. App displays all geo-locations of records on the map |
+|Exception| None|
 
 <br/>
 
@@ -159,6 +167,7 @@
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in the App|
 |Basic Flow| 1. User chooses body location area to enable camera <br/> 2. User takes photos <br/> 3. User choose a body location photo and indicate a point location |
+|Exception| None|
 
 <br/>
 
@@ -175,6 +184,7 @@
 |Precondition|The user is a patient|
 |Postcondition|The body location is indeed a reference|
 |Basic Flow| 1. When user add a new record, he/she is required to add body location photos |
+|Exception| None|
 
 <br/>
 
@@ -191,6 +201,7 @@
 |Precondition|The user is a patient|
 |Postcondition|There are indeed at least two body location photos|
 |Basic Flow| 1. The user uploads photos <br/> 2. User are able to add 2+ body location photos for each record |
+|Exception| None|
 
 <br/>
 
@@ -207,5 +218,6 @@
 |Precondition|The user is a patient|
 |Postcondition|The correct body location photo is indeed displayed|
 |Basic Flow| 1. User chooses body location photos in record detail page <br/> 2. The screen displays the body location photos with a clear indicator of a point |
+|Exception| None|
 
 <br/><br/>
