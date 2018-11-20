@@ -44,6 +44,8 @@ Accessed on 19/10/2018
 * ElasticSearch:
 <br/> https://github.com/watts1/lonelyTwitter/tree/lab5/app/src/main/java/ca/ualberta/cs/lonelytwitter Accessed on 12/11/2018
 
+* JavaDoc:
+<br/>https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html Accessed on 19/11/2018
 
 
 
