@@ -19,6 +19,7 @@
 |Precondition| The user enters keywords  |
 |Postcondition| The corresponding results are displayed |
 |Basic Flow|  1. The user can enter keywords in search bar <br/>    2. The User chooses to search   <br/> 3. Screen returns a list of all records/problems containing the keywords|
+|Exception|Message if no results are found|
 
 <br/>
 
@@ -35,6 +36,7 @@
 |Precondition|The user selects geo-location   |
 |Postcondition| The corresponding results are displayed |
 |Basic Flow|  1. The user chooses Geo-location for searching <br/>   2. Screen returns a list of all records/problems near that geo-location|
+|Exception|Message if no results are found|
 
 <br/>
 
@@ -51,6 +53,7 @@
 |Precondition| The user selects body-location |
 |Postcondition| The corresponding results are displayed |
 |Basic Flow|  1. The user chooses body-location for searching <br/>    2. Screen returns a list of all records/problems near that body-location|
+|Exception|Message if no results are found|
 <br/>
 <br/>
 
@@ -70,6 +73,7 @@
 |Precondition| The user is a care provider  |
 |Postcondition| The list of patients is displayed |
 |Basic Flow| The list view of patients will displayed on the main page <br/> for care providers |
+|Exception|None|
 <br/>
 <br/>
 
@@ -89,6 +93,7 @@
 |Precondition| The user is a care provider  |
 |Postcondition| The App updates the data of patients |
 |Basic Flow|1. The user chooses to add patients that are assigned to him/her <br/> 2. The choice takes the use to another page <br/> 3. The use can then select from a list of available patients |
+|Exception|None|
 
 <br/>
 
@@ -105,6 +110,7 @@
 |Precondition| The use is a care provider  |
 |Postcondition| The problems are displayed |
 |Basic Flow| 1. The user chooses the patient's name <br/> 2. The choice takes the user to another page <br/> 3. The new page displays a list of the selected patient's records/problems |
+|Exception|None|
 
 <br/>
 
@@ -121,6 +127,7 @@
 |Precondition| The use is a care provider   |
 |Postcondition| The App stores the updated comments from user |
 |Basic Flow| 1. The user chooses the patient's name <br/> 2. The click takes the user to another page <br/> 3. The new page displays a list of the selected patient's records/problems <br/> 4. The user then chooses a record/problem <br/> 5. The choice takes the user to the detailed record page <br/> 6. The user chooses to add comments |
+|Exception|None|
 <br/>
 <br/>
 
