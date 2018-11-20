@@ -112,7 +112,7 @@
 |Precondition|There exists a record|
 |Postcondition|New data gets stored in the App|
 |Basic Flow| 1. User chooses GPS location option in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geo-location on the map <br/> 4. User confirms the addition of the geo-location |
-|Exception| None|
+|Exception| Empty address if failed to get location|
 
 <br/>
 
