@@ -30,10 +30,12 @@ Accessed on 19/10/2018
 <br/> https://github.com/searchbox-io/Jest Accessed on 03/11/2018
 
 * Alert Dialogues:
+<br/>https://www.youtube.com/watch?v=oqEXYBepqus Accessed on 14/11/2018
 <br/>https://developer.android.com/reference/android/app/Dialog Accessed on 18/11/2018
 <br/>https://developer.android.com/guide/topics/ui/dialogs#java Accessed on 18/11/2018
 <br/>https://www.tutorialspoint.com/android/android_alert_dialoges.htm Accessed on 18/11/2018
 <br/>https://www.mkyong.com/android/android-prompt-user-input-dialog-example/ Accessed on 18/11/2018
+
 
 * Context Menu:
 <br/> https://developer.android.com/reference/android/view/ContextMenu Accessed on 15/11/2018
@@ -47,9 +49,24 @@ Accessed on 19/10/2018
 * JavaDoc:
 <br/>https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html Accessed on 19/11/2018
 
-* Array Adapter
+* Array Adapter:
 <br/>https://www.youtube.com/watch?v=NXlG69y_YCg Accessed on 14/11/2018
 
+* LocationLister:
+<br/>https://developer.android.com/reference/android/location/LocationListener Accessed on 16/11/2018
+<br/>https://www.youtube.com/watch?v=1C9mZnxaN7I&t=651s Accessed on 16/11/2018
+
+* Camera:
+<br/>https://developer.android.com/training/camera/photobasics Accessed 15/11/2018
+
+* TimePickerDialog
+<br/>https://www.youtube.com/watch?v=QMwaNN_aM3U Accessed 14/11/2018
+
+* DatePickerDialog
+<br/>https://www.youtube.com/watch?v=hwe1abDO2Ag Accessed 13/11/2018
+
+* Floating Context Menu
+<br/>https://www.youtube.com/watch?v=s1fW7CpiB9c Accessed 13/11/2018
 
 
 
