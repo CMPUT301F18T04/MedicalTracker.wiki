@@ -47,6 +47,8 @@ Accessed on 19/10/2018
 * JavaDoc:
 <br/>https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html Accessed on 19/11/2018
 
+* Array Adapter
+<br/>https://www.youtube.com/watch?v=NXlG69y_YCg. Accessed on 14/11/2018
 
 
 
