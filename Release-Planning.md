@@ -111,7 +111,6 @@ Project Part 1 has been completed on Oct.12
 ## Nov.20  Project Part 4 Finish and Due
 
 # Project Part 5 -- Final Prototype
-This section will be updated later in the project.
 
 ## Nov.21   (Part 5 first meeting)
 | # | Task | Finish Date | Status |
