@@ -96,17 +96,17 @@ Project Part 1 has been completed on Oct.12
 ## Nov.18
 | # | Task | Finish Date | Status |
 |---|:-----:| :--------:|:---:|
-|01| First JavaDoc generate and upload | Nov.18|<ul><li>- [ ] Finish|
-|02| Code Documentation amendment | Nov.18|<ul><li>- [ ] Finish|
-|03| Test Cases finish | Nov.18|<ul><li>- [ ] Finish|
-|04| Object-Oriented Design upload |Nov.18|<ul><li>- [ ] Finish|
+|01| First JavaDoc generate and upload | Nov.18|<ul><li>- [x] Finish|
+|02| Code Documentation amendment | Nov.18|<ul><li>- [x] Finish|
+|03| Test Cases finish | Nov.18|<ul><li>- [x] Finish|
+|04| Object-Oriented Design upload |Nov.18|<ul><li>- [x] Finish|
 ## Nov.19
 | # | Task | Finish Date | Status |
 |---|:-----:| :--------:|:---:|
-|01| UML update and upload | Nov.19|<ul><li>- [ ] Finish|
-|02|Reuse Statements update | Nov.19|<ul><li>- [ ] Finish|
-|03| Release Planning update | Nov.19|<ul><li>- [ ] Finish|
-|04| Small fixes to the code |Nov.19|<ul><li>- [ ] Finish|
+|01| UML update and upload | Nov.19|<ul><li>- [x] Finish|
+|02|Reuse Statements update | Nov.19|<ul><li>- [x] Finish|
+|03| Release Planning update | Nov.19|<ul><li>- [x] Finish|
+|04| Small fixes to the code |Nov.19|<ul><li>- [x] Finish|
 
 ## Nov.20  Project Part 4 Finish and Due
 
