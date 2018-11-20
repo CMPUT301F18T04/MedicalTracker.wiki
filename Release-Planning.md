@@ -120,4 +120,21 @@ This section will be updated later in the project.
 |02|Code Base of Prototype | Nov.21|<ul><li>- [ ] Finish|
 |03| Requirements Specification | Nov.21|<ul><li>- [ ] Finish|
 |04| Delivery all tasks |Nov.21|<ul><li>- [ ] Finish|
+
+## Nov.23
+| # | Task | Finish Date | Status |
+|---|:-----:| :--------:|:---:|
+|01| Test Cases| Nov.24|<ul><li>- [ ] Finish|
+|02|Reuse Statement | Nov.25|<ul><li>- [ ] Finish|
+|03| Requirements Specification | Nov.26|<ul><li>- [ ] Finish|
+|04| Delivery all tasks |Nov.27|<ul><li>- [ ] Finish|
+
+## Nov.29
+| # | Task | Finish Date | Status |
+|---|:-----:| :--------:|:---:|
+|01| Test Cases Verify| Nov.29|<ul><li>- [ ] Finish|
+|02| Release Planning Update | Nov.30|<ul><li>- [ ] Finish|
+|03| Demo Presentation: | Dec.1|<ul><li>- [ ] Finish|
+|04| Promotional Video: |Dec.2|<ul><li>- [ ] Finish|
+
 <br/><br/>
