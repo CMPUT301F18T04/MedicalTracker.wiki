@@ -20,6 +20,7 @@
 |Precondition| The user is a patient  |
 |Postcondition| Data gets stored in the App|
 |Basic Flow|  1. The user chooses the record problem option <br/>    2.The choice takes the user to another page to record   <br/> |
+|Exception| None  |
 
 * As a patient, I want the maximum length of the task title to be at least 30 characters.
 
@@ -33,7 +34,8 @@
 |Trigger| The user chooses to enter over 30 characters for title  |
 |Precondition| Title is entered |
 |Postcondition| Title within the limit is stored in the App  |
-|Basic Flow|  1. The user fills in title  <br/>   2. Error message occurs if it is over 30 characters <br/> |
+|Basic Flow|  1. The user fills in title  <br/> |
+|Exception| Error message occurs if it is over 30 characters|
 
 * As a patient, I want the maximum length of the task description to be at least 300 characters.
 
@@ -48,6 +50,7 @@
 |Precondition| Description is entered |
 |Postcondition| None |
 |Basic Flow|  1. The user fills in description  <br/>   2. Error message occurs if it is over 300 characters <br/>  |
+|Exception| Error message occurs if it is over 300 characters|
 
 * As a patient, I want to view a list of my problems, with their titles, dates, and number of records.
 
@@ -62,6 +65,7 @@
 |Precondition| The user is a patient |
 |Postcondition| None |
 |Basic Flow|  1. The list is displayed on the main page  <br/>  2. pressing the list, return to a more information page|
+|Exception| None|
 
 * As a patient, I want to edit the details for any one of my problems.
 
@@ -76,6 +80,7 @@
 |Precondition| There exists a problem to edit |
 |Postcondition| New changes gets stored in App |
 |Basic Flow|  1. The user chooses a problem to edit   <br/>    2. pressing the list for a longtime, it has edit option|
+|Exception| None|
 
 * As a patient, I want to delete a problem of mine.
 
@@ -90,6 +95,7 @@
 |Precondition| There is a problem to delete |
 |Postcondition| Data gets wiped from the App |
 |Basic Flow|  1. The user press the problem in the list for a longtime   <br/>    2. Then,it has edit or delete button  <br/> 3. press delete, it will show a information to mentioned if you want delete  <br/>  4. press yes|
+|Exception| None|
 
 * As a patient I want to add records (photos, locations, comments) to problems.
 
@@ -104,6 +110,7 @@
 |Precondition| The user is a patient|
 |Postcondition| New data gets stored in the App |
 |Basic Flow|  1. The user chooses the add records option   <br/>    2. The choice will take the user to another page <br/>   3. The user then enters information about the new record|
+|Exception| Error message occurs if the problem does not exist|
 <br/>
 
 **2. Record Details**
@@ -121,6 +128,7 @@
 |Precondition| There is a record to view |
 |Postcondition| None |
 |Basic Flow|  1. The user chooses a records to view  <br/>    2. The choice will take the user to a detailed view page |
+|Exception| None|
 
 * As a patient, I want to add records to problems.
 
@@ -135,6 +143,7 @@
 |Precondition| The user is a patient |
 |Postcondition| New data gets stored in the App |
 |Basic Flow|  1. The user chooses the add record option   <br/>    2. The choice will take the user to another page to enter information  <br/> |
+|Exception| Error message occurs if the problem does not exist|
 
 * As a patient, records can have a geo-location.
 
@@ -149,6 +158,7 @@
 |Precondition| There is a problem for adding location |
 |Postcondition| New data gets stored in the App |
 |Basic Flow|  1. The user adds a problem <br/>    2. The user chooses the add location option   <br/>|
+|Exception|None|
 
 * As a patient, records can have a body location.
 
@@ -163,6 +173,7 @@
 |Precondition| There exists a record to add body location to |
 |Postcondition| New data gets stored in the App |
 |Basic Flow|  1. The user adds a record<br/>    2. The user chooses the add body location option  <br/>|
+|Exception| None|
 
 * As a patient, records can have a title and comment.
 
@@ -177,6 +188,7 @@
 |Precondition| The user is a patient |
 |Postcondition| New data gets stored in the App |
 |Basic Flow|  The user chooses add record option|
+|Exception| None|
 
 * As a patient, records can have a photo.
 
@@ -191,6 +203,7 @@
 |Precondition| The user is a patient |
 |Postcondition| New photo gets stored in the App |
 |Basic Flow|  1. The user chooses add record option <br/> 2. The user chooses upload a photo option|
+|Exception| None|
 
 * As care provider, I want to add new comment records to a problem for my patients.
 
@@ -205,6 +218,7 @@
 |Precondition| The user is a care-provider |
 |Postcondition| New data gets stored in the App |
 |Basic Flow|  1. The user checksout a record <br/> 2. The user chooses the add comment option|
+|Exception| Error message occurs if the record does not exist|
 
 * As a patient, records have a timestamp.
 
@@ -219,6 +233,7 @@
 |Precondition| A record is added by the user who is a patient |
 |Postcondition| Timestamp gets stored in the App |
 |Basic Flow|  The user chooses add record option|
+|Exception| None|
 
 * As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
 
@@ -233,6 +248,7 @@
 |Precondition| The patients already filled all other information about their problem |
 |Postcondition| The photo saved in the App |
 |Basic Flow|  1.  The user chooses photo taking option in the record page  <br/>    2. The user can then pull up gallery to show multiple photos for showing progression|
+|Exception| None|
 <br/>
 
 **3. User Profile**
@@ -250,6 +266,7 @@
 |Precondition| The person wishes to become a user(patient) of the App |
 |Postcondition| A unique id for that user is stored in the App |
 |Basic Flow|  1. The user chooses to sign up for an account <br/> 2. The user successfully sign up for an account  |
+|Exception| Error message occurs if the userid already exists|
 
 * As a patient, I want the minimum user-id to be at least 8 characters.
 
@@ -264,6 +281,7 @@
 |Precondition| The user is a patient |
 |Postcondition| Error message if it's over limit |
 |Basic Flow| 1. The user chooses to sign up for an account <br/> 2. The user is in the process of entering user id|
+|Exception| Error message occurs if the userid length is less than 8 characters|
 
 * As a patient, I want the contact information to include an email address and a phone number.
 
@@ -278,6 +296,7 @@
 |Precondition| The user is Logining in or signing up|
 |Postcondition| None |
 |Basic Flow|  1. The user is in the account detail page  <br/>    2. The App will command the user to enter email address and phone number in correct form   |
+|Exception| None|
 
 * As a patient, I want to edit the contact information in my profile.
 
@@ -292,6 +311,7 @@
 |Precondition| The person must be a registered user of the App |
 |Postcondition| New edits gets stored in the App |
 |Basic Flow|  1. The user is in the account detail page  <br/>    2. The user changes the information that they wish to change <br/> 3. The user confirms all the changes |
+|Exception| Error message occurs if the required fields are not filled in|
 
 * As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
@@ -306,3 +326,5 @@
 |Precondition| A username is shown |
 |Postcondition| None |
 |Basic Flow|  1.  The user looks for a user <br/> 2. The user can chooses the user that they wish to see the contact information of|
+|Exception| None|
+<br/>
