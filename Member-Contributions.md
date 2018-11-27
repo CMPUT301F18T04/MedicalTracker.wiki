@@ -19,3 +19,12 @@ Everyone joins this organization.
 |Xinyang Li|Finished UML diagram.|
 |Zhonghao Lu|Finished a part of unit test.|
 |Qiaoyan Zhang|Finished a part of unit test.|
+## Project Part 4
+| Team Member  | Contributions  |
+|:-------|:------------|
+|Jingyuan Ma|Finished doctor page. |
+|Devin Dai|Finished doctor page.|
+|Yuan Wang|Finished login page, register page and setting page.|
+|Xinyang Li|Update UML, UI Mock-up, storyboard, finished information page.|
+|Zhonghao Lu|Finished patient page.|
+|Qiaoyan Zhang|Finished patient page.|
