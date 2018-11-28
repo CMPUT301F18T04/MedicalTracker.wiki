@@ -38,7 +38,16 @@
 * Code Documentation
 * Test Cases
 * Reuse Statement
+<br/>
+
+**Project Part 5 Requirements:**
+* Code Base of Prototype
+* App implementation
+* Code Documentation
+* Test Cases
+* Reuse Statement
+* Demo Presentation
+* Promotional Video
 
 <br/>
 <br/>
-
