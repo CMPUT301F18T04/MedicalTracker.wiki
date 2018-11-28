@@ -13,6 +13,10 @@
 <br/>
 <br/>
 
+**Project Part 1 Requirements:**
+* Creates and joins the organization
+<br/>
+
 **Project Part 2 Requirements:**
 
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/User-Interface-Mockup-and-Storyboard)
