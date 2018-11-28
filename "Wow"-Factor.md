@@ -12,6 +12,7 @@
 |Precondition| App user must be a registered user of the App  |
 |Postcondition| App is displayed in the language chosen |
 |Basic Flow|  1. The user click setting button <br/>    2. The user clicks a language option |
+|Exception| None |
 
 <br/>
 <br/>
