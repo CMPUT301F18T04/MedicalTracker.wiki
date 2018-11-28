@@ -68,4 +68,4 @@ Accessed on 19/10/2018
 <br/>https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html Accessed on 19/11/2018
 
 * Google Map:
-<br/>https://github.com/mitchtabian/Google-Maps-Google-Places/tree/master/app/src/main/java/codingwithmitch/com/googlemapsgoogleplaces Accessed on 28/11/2018
+<br/>https://github.com/mitchtabian/Google-Maps-Google-Places/tree/master/app/src/main/java/codingwithmitch/com/googlemapsgoogleplaces Accessed on 22/11/2018
