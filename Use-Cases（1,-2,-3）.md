@@ -327,4 +327,66 @@
 |Postcondition| None |
 |Basic Flow|  1.  The user looks for a user <br/> 2. The user can chooses the user that they wish to see the contact information of|
 |Exception| None|
+
+* As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+
+|        |      |
+|:-------|:------------|
+| ID  | 3.6  | 
+| Name  | Login requirement |
+| Actor(s)| Patients, Care provider |
+| Description  | People can login without the password or scan the QR code |
+|User Story| US 03.04.01 *new* |
+|Trigger| The user wishes to login the app by using their username or scanning their QR code |
+|Precondition| A username is own |
+|Postcondition| None |
+|Basic Flow|  1.  The user login on the previous machines by using their username <br/> 2. The user choose new machine, they need to scan the previous machines QR code as security detection|
+|Exception| None|
+
+
+* As a patient or care provider, when I use a new device I want to be able to use the same profile.
+
+|        |      |
+|:-------|:------------|
+| ID  | 3.7  | 
+| Name  | Same profile form |
+| Actor(s)| Patients, Care provider |
+| Description  | User can see the same profile form |
+|User Story| US 03.05.01 *new* |
+|Trigger| The user goes to silde bar "profile" |
+|Precondition| Login or signup |
+|Postcondition| None |
+|Basic Flow|  1. The user goes to slide bar "Profile" option  <br/> 2. it has the same form, such as username, email, phone_number etc |
+|Exception| error message if you edit the information is not succeed or requirement |
+
+
+* As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
+
+|        |      |
+|:-------|:------------|
+| ID  | 3.8  | 
+| Name  | Share the QR code to doctor |
+| Actor(s)| Patients, Care provider |
+| Description  | User can share their QR code |
+|User Story| US 03.06.01 *new* |
+|Trigger| The user  |
+|Precondition| Login or signup |
+|Postcondition| None |
+|Basic Flow|  1.   <br/> 2.  |
+|Exception| None |
+
+* As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
+
+|        |      |
+|:-------|:------------|
+| ID  | 3.8  | 
+| Name  | Share the QR code to new machine |
+| Actor(s)| Patients, Care provider |
+| Description  | User can share their QR code to login new machine |
+|User Story| US 03.07.01 *new* |
+|Trigger| The user  |
+|Precondition| Login or signup in old machine |
+|Postcondition| None |
+|Basic Flow|  1.   <br/> 2.  |
+|Exception| None |
 <br/>
