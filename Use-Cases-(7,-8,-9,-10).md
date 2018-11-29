@@ -220,4 +220,55 @@
 |Basic Flow| 1. User chooses body location photos in record detail page <br/> 2. The screen displays the body location photos with a clear indicator of a point |
 |Exception| None|
 
+<br/>
+
+* As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
+
+|  |  |
+|:-------|:------------|
+| ID | 10.5 |
+| Name | Associate record/photo with body locations |
+|Actor(s)| Patient |
+| Description | As a patient, when making a record I want to choose from available body locations to associate with a photo or a record. |
+|User Story| US 11.05.01 |
+|Trigger|The user chooses body locations in edit/add record page  |
+|Precondition|The user is a patient|
+|Postcondition|A body location is selected for a record/photo|
+|Basic Flow| 1. The user chooses body location in add/edit record page |
+|Exception| None|
+
+<br/>
+
+* As a patient, I should be able to add body location photos.
+
+|  |  |
+|:-------|:------------|
+| ID | 10.6 |
+| Name | Add body location photos |
+|Actor(s)| Patient |
+| Description | As a patient, I should be able to add body location photos. |
+|User Story| US 11.06.01 |
+|Trigger|The user chooses to add body location photos in add/edit record detail page  |
+|Precondition|The user is a patient|
+|Postcondition|A body location photo is added to a record|
+|Basic Flow| 1. The user chooses to add body location photos <br/> 2. The camera of a device is enabled and the user takes a photo <br/> 3. The user confirms the photo or cancels to go back to step 2  |
+|Exception| None|
+
+<br/>
+
+* As a patient, I should be able to remove body location photos.
+
+|  |  |
+|:-------|:------------|
+| ID | 10.7 |
+| Name | Remove body location photos |
+|Actor(s)| Patient |
+| Description | As a patient, I should be able to remove body location photos. |
+|User Story| US 11.07.01 |
+|Trigger|The user chooses to remove body location photos in edit record detail page  |
+|Precondition|The user is a patient|
+|Postcondition|body location photos of a record are removed |
+|Basic Flow| 1. The user chooses to view body location photos <br/> 2. The user chooses body location photos that he/she wanted to remove <br/> 3. The app asks for confirmation of removing <br/> 4. The user chooses to confirm or cancel <br/> 5. The app removes the body location photos of a record or goes back to body location photos view page.  |
+|Exception| None|
+
 <br/><br/>
