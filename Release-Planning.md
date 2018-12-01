@@ -115,25 +115,25 @@ Project Part 1 has been completed on Oct.12
 ## Nov.21   (Part 5 first meeting)
 | # | Task | Finish Date | Status |
 |---|:-----:| :--------:|:---:|
-|01| Address the feedback of project 4 from TA | Nov.21|<ul><li>- [ ] Finish|
-|02|Code Base of Prototype | Nov.21|<ul><li>- [ ] Finish|
-|03| Requirements Specification | Nov.21|<ul><li>- [ ] Finish|
-|04| Delivery all tasks |Nov.21|<ul><li>- [ ] Finish|
+|01| Address the feedback of project 4 from TA | Nov.21|<ul><li>- [x] Finish|
+|02|Code Base of Prototype | Nov.21|<ul><li>- [x] Finish|
+|03| Requirements Specification | Nov.21|<ul><li>- [x] Finish|
+|04| Delivery all tasks |Nov.21|<ul><li>- [x] Finish|
 
 ## Nov.23
 | # | Task | Finish Date | Status |
 |---|:-----:| :--------:|:---:|
-|01| Test Cases| Nov.24|<ul><li>- [ ] Finish|
-|02|Reuse Statement | Nov.25|<ul><li>- [ ] Finish|
-|03| Requirements Specification | Nov.26|<ul><li>- [ ] Finish|
-|04| Delivery all tasks |Nov.27|<ul><li>- [ ] Finish|
+|01| Test Cases| Nov.24|<ul><li>- [x] Finish|
+|02|Reuse Statement | Nov.25|<ul><li>- [x] Finish|
+|03| Requirements Specification | Nov.26|<ul><li>- [x] Finish|
+|04| Delivery all tasks |Nov.27|<ul><li>- [x] Finish|
 
 ## Nov.29
 | # | Task | Finish Date | Status |
 |---|:-----:| :--------:|:---:|
-|01| Test Cases Verify| Nov.29|<ul><li>- [ ] Finish|
-|02| Release Planning Update | Nov.30|<ul><li>- [ ] Finish|
-|03| Demo Presentation: | Dec.1|<ul><li>- [ ] Finish|
+|01| Test Cases Verify| Nov.29|<ul><li>- [x] Finish|
+|02| Release Planning Update | Nov.30|<ul><li>- [x] Finish|
+|03| Demo Presentation: | Dec.1|<ul><li>- [] Finish|
 |04| Promotional Video: |Dec.2|<ul><li>- [ ] Finish|
 
 ## Dec.3  Project Part 5 Finish and Due
