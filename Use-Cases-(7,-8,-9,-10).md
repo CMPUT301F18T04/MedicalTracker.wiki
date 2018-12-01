@@ -19,7 +19,7 @@
 |Trigger| The user wishes to add or edit offline    |
 |Precondition|Offline|
 |Postcondition|Changes gets stored in App|
-|Basic Flow|  1. When the MedicalTracker app is offline, the user adds/edits problems/records   <br/>    2. All changes are saved <br/> 3. When the MedicalTracker app is online, all changes are synchronized automaticlly |
+|Basic Flow|  1. When the MedicalTracker app is offline, the user adds/edits problems/records   <br/>    2. All changes are saved <br/> 3. When the MedicalTracker app is online, all changes are synchronized automatically |
 |Exception|None|
 
 <br/>
@@ -40,7 +40,7 @@
 |Trigger| The user wishes to add a photo  |
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in App|
-|Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edits on the record details page <br/> 3. User chooses open camera option <br/> 4. User takes a picture <br/> 5. User confirms in preview page to save the photograph and jump to <br/> record detail activity or cancel in preview page to open the camera again |
+|Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edits on the record details page <br/> 3. User chooses open camera option <br/> 4. User takes a picture <br/> 5. The user confirms in preview page to save the photograph and jump to <br/> record detail activity or cancel in preview page to open the camera again |
 |Exception|None|
 
 <br/>
@@ -55,7 +55,7 @@
 | Description  |  Patient can add at least 10 photographs to one record |
 |User Story| US 09.01.02 |
 |Trigger| Over the limit    |
-|Precondition|The user has a record to add photo to|
+|Precondition|The user has a record to add a photo to|
 |Postcondition|Changes gets stored in the App|
 |Basic Flow|  1. In the record detail page, remind the user that how many more photographs she/he can added  <br/> 2. If the number of photographs of the record is equal to the limit, remind the user to <br/> delete photos before he/she adds photos |
 |Exception|None|
@@ -74,7 +74,7 @@
 |Trigger| The user chooses to view uploaded photos  |
 |Precondition|The viewer is a registered user|
 |Postcondition| The corresponding photos are displayed|
-|Basic Flow| 1.User chooses a specific record <br/>2. The record details are shown and user presses on the thumbnail of photographs <br/> 3. All photographs of the record are shown |
+|Basic Flow| 1.User chooses a specific record <br/>2. The record details are shown and the user presses on the thumbnail of photographs <br/> 3. All photographs of the record are shown |
 |Exception|None|
 
 <br/>
@@ -111,12 +111,12 @@
 |Trigger| The user chooses to add a geo-location  |
 |Precondition|There exists a record|
 |Postcondition|New data gets stored in the App|
-|Basic Flow| 1. User chooses GPS location option in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geo-location on the map <br/> 4. User confirms the addition of the geo-location |
+|Basic Flow| 1. User chooses GPS location option in record detail page <br/> 2. App displays a map and a default location is chosen <br/> 3. User can adjust the geo-location on the map <br/> 4. The user confirms the addition of the geo-location |
 |Exception| Empty address if failed to get location|
 
 <br/>
 
-* As a patient or provider, I want to view any geo location for a record, on a map.
+* As a patient or provider, I want to view any geo-location for a record, on a map.
 
 |  |  |
 |:-------|:------------|
@@ -128,7 +128,7 @@
 |Trigger|The user chooses to view the geo-location   |
 |Precondition|There is a record|
 |Postcondition|The locations are displayed|
-|Basic Flow| 1. User chooses the geo-location option on record detail page <br/> 2. App displays the geo-location on a map |
+|Basic Flow| 1. User chooses the geo-location option on record detail page <br/> 2. The app displays the geo-location on a map |
 |Exception| None|
 
 <br/>
@@ -145,7 +145,7 @@
 |Trigger| The user chooses to view the map of the patient's records  |
 |Precondition|There exists records of the patient|
 |Postcondition|The locations are displayed|
-|Basic Flow| 1. User chooses view_all_locations option on the map <br/> 2. App displays all geo-locations of records on the map |
+|Basic Flow| 1. User chooses view_all_locations option on the map <br/> 2. The app displays all geo-locations of records on the map |
 |Exception| None|
 
 <br/>
@@ -166,7 +166,7 @@
 |Trigger|The user chooses to upload the body location photos   |
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in the App|
-|Basic Flow| 1. User chooses body location area to enable camera <br/> 2. User takes photos <br/> 3. User choose a body location photo and indicate a point location |
+|Basic Flow| 1. User chooses body location area to enable camera <br/> 2. User takes photos <br/> 3. The user chooses a body location photo and indicates a point location |
 |Exception| None|
 
 <br/>
@@ -183,7 +183,7 @@
 |Trigger| None  |
 |Precondition|The user is a patient|
 |Postcondition|The body location is indeed a reference|
-|Basic Flow| 1. When user add a new record, he/she is required to add body location photos |
+|Basic Flow| 1. When a user adds a new record, he/she is required to add body location photos |
 |Exception| None|
 
 <br/>
@@ -200,7 +200,7 @@
 |Trigger|The user chooses to upload photos  |
 |Precondition|The user is a patient|
 |Postcondition|There are indeed at least two body location photos|
-|Basic Flow| 1. The user uploads photos <br/> 2. User are able to add 2+ body location photos for each record |
+|Basic Flow| 1. The user uploads photos <br/> 2. The user is able to add 2+ body location photos for each record |
 |Exception| None|
 
 <br/>
@@ -270,5 +270,39 @@
 |Postcondition|body location photos of a record are removed |
 |Basic Flow| 1. The user chooses to view body location photos <br/> 2. The user chooses body location photos that he/she wanted to remove <br/> 3. The app asks for confirmation of removing <br/> 4. The user chooses to confirm or cancel <br/> 5. The app removes the body location photos of a record or goes back to body location photos view page.  |
 |Exception| None|
+
+<br/>
+
+* As a patient, I should be able to label body location photos.
+
+|  |  |
+|:-------|:------------|
+| ID | 10.8 |
+| Name | Label body location photos |
+|Actor(s)| Patient |
+| Description | As a patient, I should be able to label body location photos |
+|User Story| US 11.08.01 |
+|Trigger|The user need to specify where the problem is on the photos  |
+|Precondition|The user is a patient|
+|Postcondition| A label was labeled on the body location photos |
+|Basic Flow| 1. After the user took a photo, the user points a point on the photo <br/> 2. The app put on a circle label on the point where the user pointed |
+|Exception| None|
+
+<br/>
+
+* As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.
+
+|  |  |
+|:-------|:------------|
+| ID | 10.8 |
+| Name | Store body-location photos |
+|Actor(s)| Patient |
+| Description | As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast. |
+|User Story| US 11.09.01 |
+|Trigger|The user could access body-location photos faster  |
+|Precondition|The user is a patient|
+|Postcondition|Body location photos are stored locally on the user's device and remotely |
+|Basic Flow| 1. The user takes body location photos <br/> 2. The user confirms to add a record with the body location photos <br/> 3. The app store the body location photos on his/her device |
+|Exception| The storage of a device is insufficient|
 
 <br/><br/>
