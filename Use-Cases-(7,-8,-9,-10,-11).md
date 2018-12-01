@@ -305,6 +305,7 @@
 |Basic Flow| 1. The user takes body location photos <br/> 2. The user confirms to add a record with the body location photos <br/> 3. The app store the body location photos on his/her device |
 |Exception| The storage of a device is insufficient|
 
+<br/>
 **10. Sys-admin**
 
 <br/>
