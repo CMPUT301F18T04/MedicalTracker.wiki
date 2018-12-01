@@ -69,3 +69,13 @@ Accessed on 19/10/2018
 
 * Google Map:
 <br/>https://github.com/mitchtabian/Google-Maps-Google-Places/tree/master/app/src/main/java/codingwithmitch/com/googlemapsgoogleplaces Accessed on 22/11/2018
+
+* Photo Marker:
+<br/>https://www.youtube.com/watch?v=zUQnDGE1d40 Accessed on 26/11/2018
+<br/>https://www.youtube.com/watch?v=cfwO0Yui43g&t=7s Accessed on 26/11/2018
+
+* Resize Bitmap:
+<br/>https://stackoverflow.com/questions/4837715/how-to-resize-a-bitmap-in-android Accessed on 27/11/2018
+
+* Custom View:
+<br/>https://stackoverflow.com/questions/4074937/android-how-to-get-a-custom-views-height-and-width Accessed on 27/11/2018
