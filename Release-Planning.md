@@ -133,7 +133,7 @@ Project Part 1 has been completed on Oct.12
 |---|:-----:| :--------:|:---:|
 |01| Test Cases Verify| Nov.29|<ul><li>- [x] Finish|
 |02| Release Planning Update | Nov.30|<ul><li>- [x] Finish|
-|03| Demo Presentation: | Dec.1|<ul><li>- [] Finish|
+|03| Demo Presentation: | Dec.1|<ul><li>- [ ] Finish|
 |04| Promotional Video: |Dec.2|<ul><li>- [ ] Finish|
 
 ## Dec.3  Project Part 5 Finish and Due
