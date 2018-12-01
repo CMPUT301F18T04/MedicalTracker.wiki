@@ -305,4 +305,25 @@
 |Basic Flow| 1. The user takes body location photos <br/> 2. The user confirms to add a record with the body location photos <br/> 3. The app store the body location photos on his/her device |
 |Exception| The storage of a device is insufficient|
 
+**10. Sys-admin**
+
+<br/>
+
+* As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.
+
+|  |  |
+|:-------|:------------|
+| ID | 10.8 |
+| Name | Open source software service-side tool |
+|Actor(s)| sysadmin |
+| Description | As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting. |
+|User Story| US 12.01.01 |
+|Trigger|The sysadmin wants to avoid proprietary software for data-hosting  |
+|Precondition|Data of the app needs to be stored and accessed by users |
+|Postcondition|Data of the app stores on a Free/Libre Open Source Software |
+|Basic Flow|1. When users are adding, editing or deleting records/problems/profile and so on, the app saved data on Elasticsearch |
+|Exception| The Elasticsearch crashed when the app stores or accesses data|
+
+
+
 <br/><br/>
