@@ -356,8 +356,8 @@
 |Trigger| The user goes to silde bar "profile" |
 |Precondition| Login or signup |
 |Postcondition| None |
-|Basic Flow|  1. The user goes to slide bar "Profile" option  <br/> 2. it has the same form, such as username, email, phone_number etc |
-|Exception| error message if you edit the information is not succeed or requirement |
+|Basic Flow|  1. The user goes to slide bar "Profile" option  <br/> 2. It has the same form, such as username, email, phone_number etc |
+|Exception| Error message if you edit the information is not succeed or requirement |
 
 
 * As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
@@ -372,8 +372,8 @@
 |Trigger| The user  |
 |Precondition| Login or signup |
 |Postcondition| None |
-|Basic Flow|  1.   <br/> 2.  |
-|Exception| None |
+|Basic Flow|  1. In the side bar, it has a OR code option  <br/> 2. You can provide the QR code for doctor to scan <br/> 3. Doctor can use "+" to scan patient QR code|
+|Exception| Error message if the QR code not exists |
 
 * As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
 
@@ -387,6 +387,6 @@
 |Trigger| The user  |
 |Precondition| Login or signup in old machine |
 |Postcondition| None |
-|Basic Flow|  1.   <br/> 2.  |
-|Exception| None |
+|Basic Flow|  1. Patient use old machine's QR code to login new machine   <br/> 2. Input the username Then it will need scan the old machine's QRcode |
+|Exception| Error message if the QR code not exists |
 <br/>
