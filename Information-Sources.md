@@ -79,3 +79,9 @@ Accessed on 19/10/2018
 
 * Custom View:
 <br/>https://stackoverflow.com/questions/4074937/android-how-to-get-a-custom-views-height-and-width Accessed on 27/11/2018
+
+* QRcode Scanner
+<br/>https://www.youtube.com/watch?v=A2PqYkLb_-A Accessed on 21/11/2018
+
+* Obtain Device ID
+<br/>https://blog.csdn.net/a360940265a/article/details/79907844 Accessed on 24/11/2018
