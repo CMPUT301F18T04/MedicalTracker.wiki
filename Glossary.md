@@ -17,6 +17,7 @@
 |Login Page| The page that used to login.    |
 |Logout| Logout of the current user's account.    |
 |Main Page| The first page after login. The main page contains navigation of other pages.    |
+|Mark photo|The user can circle the area where the problem is on an uploaded photo.|
 |Patient | A patient can add a problem, record some details in a problem.  |
 |Password  | Used to log in with UserName together.  |
 |Photo| An image that the user chooses to upload to the App to indicate a health problem.|
