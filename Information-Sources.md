@@ -19,7 +19,7 @@
 **Use Case Resources:**
 <br/>
 * https://ibimapublishing.com/articles/JSCCRM/2017/291331/ <br/>
-Omneya Kandil and Rasha Abd El Aziz (2017), “Developing a Business Model to Help SMEs Implement an Effective Supply Chain using Unified Modeling Language" , Journal of Supply Chain and Customer Relationship Management, Vol. 2017 (2017), Article ID 291331, DOI: 10.5171/2017. 291331. <br/>
+Omneya Kandil and Rasha Abd El Aziz (2017), “Developing a Business Model to Help SMEs Implement an Effective Supply Chain using Unified Modeling Language", Journal of Supply Chain and Customer Relationship Management, Vol. 2017 (2017), Article ID 291331, DOI: 10.5171/2017. 291331. <br/>
 Accessed on 19/10/2018
 * Icons
 http://www.iconfont.cn/ Accessed on 24/11/2018
@@ -89,3 +89,6 @@ http://www.iconfont.cn/ Accessed on 24/11/2018
 
 * Obtain Device ID
 <br/>https://blog.csdn.net/a360940265a/article/details/79907844 Accessed on 24/11/2018
+
+* Scroll Bar
+<br/>https://stackoverflow.com/questions/1748977/making-textview-scrollable-on-android Accessed on 25/11/2018
