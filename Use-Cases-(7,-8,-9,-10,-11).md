@@ -303,7 +303,7 @@
 |Precondition|The user is a patient|
 |Postcondition|Body location photos are stored locally on the user's device and remotely |
 |Basic Flow| 1. The user takes body location photos <br/> 2. The user confirms to add a record with the body location photos <br/> 3. The app store the body location photos on his/her device |
-|Exception| The storage of a device is insufficient|
+|Exception| Limitation of storage of a device|
 
 <br/>
 
@@ -324,7 +324,7 @@
 |Precondition|Data of the app needs to be stored and accessed by users |
 |Postcondition|Data of the app stores on a Free/Libre Open Source Software |
 |Basic Flow|1. When users are adding, editing or deleting records/problems/profile and so on, the app saved data on Elasticsearch |
-|Exception| The Elasticsearch crashed when the app stores or accesses data|
+|Exception| Elasticsearch crashes when the app stores or accesses data|
 
 
 
