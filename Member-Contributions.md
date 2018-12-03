@@ -31,7 +31,7 @@ Everyone joins this organization.
 
 ## Project Part 5
 | Team Member  | Contributions  |
-|:----------|:------------|
+|:----------|:-------------------|
 |Jingyuan Ma|Unit tests, Slideshow, Doctor activities, Model classes, ElasticSearch, UML, Offline, QR-code.|
 |Devin Dai|Doctor/Patient page, French translation, UI cosmetics, Use cases.|
 |Yuan Wang|Login page, register page and setting page, Language translations.|
