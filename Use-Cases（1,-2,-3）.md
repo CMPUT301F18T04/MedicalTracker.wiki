@@ -335,12 +335,12 @@
 | ID  | 3.6  | 
 | Name  | Login requirement |
 | Actor(s)| Patients, Care provider |
-| Description  | People can login without the password or scan the QR code |
+| Description  | People can login by scanning the QR code instead of using a password|
 |User Story| US 03.04.01 *new* |
 |Trigger| The user wishes to login the app by using their username or scanning their QR code |
-|Precondition| A account is user's own account |
+|Precondition| The account is the user's own account |
 |Postcondition| None |
-|Basic Flow|  1.  The user login on the previous machines by using their username <br/> 2. The user choose new machine, they need to scan the previous machines QR code as security detection|
+|Basic Flow|  1.  The user login on the previous machines by using their username <br/> 2. The user chooses new machine and scans the previous machine's QR code as security detection|
 |Exception| None|
 
 
@@ -351,13 +351,13 @@
 | ID  | 3.7  | 
 | Name  | Same profile form |
 | Actor(s)| Patients, Care provider |
-| Description  | User can see the same profile form |
+| Description  | User can see the same profile |
 |User Story| US 03.05.01 *new* |
-|Trigger| The user goes to silde bar "profile" |
-|Precondition| Login or signup |
+|Trigger| The user goes to slide bar with the option "profile" |
+|Precondition| Must be a registered user of the App |
 |Postcondition| None |
 |Basic Flow|  1. The user goes to slide bar "Profile" option  <br/> 2. It has the same form, such as username, email, phone_number etc |
-|Exception| Error message if you edit the information is not succeed or requirement |
+|Exception|None|
 
 
 * As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
@@ -369,11 +369,11 @@
 | Actor(s)| Patients, Care provider |
 | Description  | User can share their QR code |
 |User Story| US 03.06.01 *new* |
-|Trigger| The user  |
-|Precondition| Login or signup |
-|Postcondition| None |
+|Trigger| The user needs to add another user|
+|Precondition| User of the App |
+|Postcondition| The other user gets added to the current user's user list |
 |Basic Flow|  1. In the side bar, it has a OR code option  <br/> 2. You can provide the QR code for doctor to scan <br/> 3. Doctor can use "+" to scan patient QR code|
-|Exception| Error message if the QR code not exists |
+|Exception| Error message if the QR code not exists or has already been scanned|
 
 * As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
 
@@ -384,9 +384,9 @@
 | Actor(s)| Patients, Care provider |
 | Description  | User can share their QR code to login new machine |
 |User Story| US 03.07.01 *new* |
-|Trigger| The user  |
-|Precondition| Login or signup in old machine |
-|Postcondition| None |
+|Trigger| The user needs to sign into a new device|
+|Precondition| Login or signup on old machine |
+|Postcondition| All the information gets transferred onto new device |
 |Basic Flow|  1. Patient use old machine's QR code to login new machine   <br/> 2. Input the username Then it will need scan the old machine's QRcode |
-|Exception| Error message if the QR code not exists |
+|Exception| Error message if the QR code not exists or has already been scanned|
 <br/>
