@@ -136,6 +136,6 @@ Project Part 1 has been completed on Oct.12
 |03| Demo Presentation: | Dec.1|<ul><li>- [x] Finish|
 |04| Promotional Video: |Dec.2|<ul><li>- [x] Finish|
 
-## Dec.3  Project Part 5 Finish and Due
-## Whole project finish
+## Dec.3  Project Part 5 Finished and Due
+## Whole project finished
 <br/><br/>
