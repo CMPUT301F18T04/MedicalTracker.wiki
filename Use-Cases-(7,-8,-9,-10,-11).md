@@ -19,8 +19,8 @@
 |Trigger| The user wishes to add or edit offline    |
 |Precondition|Offline|
 |Postcondition|Changes gets stored in App|
-|Basic Flow|  1. When the MedicalTracker app is offline, the user adds/edits problems/records   <br/>    2. All changes are saved <br/> 3. When the MedicalTracker app is online, all changes are synchronized automatically |
-|Exception|None|
+|Basic Flow|  1. When the MedicalTracker app is offline, the user adds/edits problems/records   <br/>    2. All changes are saved <br/> 3. Once the MedicalTracker app is online, all changes are synchronized automatically |
+|Exception|The device cannot get geo-location information offline, which causes users cannot edit geo-locations for records |
 
 <br/>
 
@@ -41,7 +41,7 @@
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in App|
 |Basic Flow| 1. User chooses a specific record he/she wants to add photographs to <br/> 2. User presses edits on the record details page <br/> 3. User chooses open camera option <br/> 4. User takes a picture <br/> 5. The user confirms in preview page to save the photograph and jump to <br/> record detail activity or cancel in preview page to open the camera again |
-|Exception|None|
+|Exception|The device has no permission to camera|
 
 <br/>
 
@@ -58,7 +58,7 @@
 |Precondition|The user has a record to add a photo to|
 |Postcondition|Changes gets stored in the App|
 |Basic Flow|  1. In the record detail page, remind the user that how many more photographs she/he can added  <br/> 2. If the number of photographs of the record is equal to the limit, remind the user to <br/> delete photos before he/she adds photos |
-|Exception|None|
+|Exception|The storage of local device or server is full|
 
 <br/>
 
@@ -75,7 +75,7 @@
 |Precondition|The viewer is a registered user|
 |Postcondition| The corresponding photos are displayed|
 |Basic Flow| 1.User chooses a specific record <br/>2. The record details are shown and the user presses on the thumbnail of photographs <br/> 3. All photographs of the record are shown |
-|Exception|None|
+|Exception| None |
 
 <br/>
 
@@ -129,7 +129,7 @@
 |Precondition|There is a record|
 |Postcondition|The locations are displayed|
 |Basic Flow| 1. User chooses the geo-location option on record detail page <br/> 2. The app displays the geo-location on a map |
-|Exception| None|
+|Exception| The app lost google play services|
 
 <br/>
 
@@ -146,7 +146,7 @@
 |Precondition|There exists records of the patient|
 |Postcondition|The locations are displayed|
 |Basic Flow| 1. User chooses view_all_locations option on the map <br/> 2. The app displays all geo-locations of records on the map |
-|Exception| None|
+|Exception| The app lost google play services|
 
 <br/>
 
@@ -167,7 +167,7 @@
 |Precondition|The user is a patient|
 |Postcondition|Changes gets stored in the App|
 |Basic Flow| 1. User chooses body location area to enable camera <br/> 2. User takes photos <br/> 3. The user chooses a body location photo and indicates a point location |
-|Exception| None|
+|Exception| The internet is unstable caused uploading failed|
 
 <br/>
 
@@ -183,8 +183,8 @@
 |Trigger| None  |
 |Precondition|The user is a patient|
 |Postcondition|The body location is indeed a reference|
-|Basic Flow| 1. When a user adds a new record, he/she is required to add body location photos |
-|Exception| None|
+|Basic Flow| 1. The user takes a photo <br/> 2. The user marks a point on the paper-doll cutout |
+|Exception| None |
 
 <br/>
 
@@ -201,7 +201,7 @@
 |Precondition|The user is a patient|
 |Postcondition|There are indeed at least two body location photos|
 |Basic Flow| 1. The user uploads photos <br/> 2. The user is able to add 2+ body location photos for each record |
-|Exception| None|
+|Exception| The storage of the local device is full|
 
 <br/>
 
@@ -218,7 +218,7 @@
 |Precondition|The user is a patient|
 |Postcondition|The correct body location photo is indeed displayed|
 |Basic Flow| 1. User chooses body location photos in record detail page <br/> 2. The screen displays the body location photos with a clear indicator of a point |
-|Exception| None|
+|Exception| There wasn't an indicator of a point on the picture |
 
 <br/>
 
@@ -234,7 +234,7 @@
 |Trigger|The user chooses body locations in edit/add record page  |
 |Precondition|The user is a patient|
 |Postcondition|A body location is selected for a record/photo|
-|Basic Flow| 1. The user chooses body location in add/edit record page |
+|Basic Flow| 1. The user is trying to add a record <br/> 2. The user chooses body location in add record page <br/> 3. The user takes photos |
 |Exception| None|
 
 <br/>
@@ -252,7 +252,7 @@
 |Precondition|The user is a patient|
 |Postcondition|A body location photo is added to a record|
 |Basic Flow| 1. The user chooses to add body location photos <br/> 2. The camera of a device is enabled and the user takes a photo <br/> 3. The user confirms the photo or cancels to go back to step 2  |
-|Exception| None|
+|Exception| The app does not have camera permissions|
 
 <br/>
 
@@ -269,7 +269,7 @@
 |Precondition|The user is a patient|
 |Postcondition|body location photos of a record are removed |
 |Basic Flow| 1. The user chooses to view body location photos <br/> 2. The user chooses body location photos that he/she wanted to remove <br/> 3. The app asks for confirmation of removing <br/> 4. The user chooses to confirm or cancel <br/> 5. The app removes the body location photos of a record or goes back to body location photos view page.  |
-|Exception| None|
+|Exception| The device has no internet services|
 
 <br/>
 
