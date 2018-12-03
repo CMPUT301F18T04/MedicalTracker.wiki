@@ -338,7 +338,7 @@
 | Description  | People can login without the password or scan the QR code |
 |User Story| US 03.04.01 *new* |
 |Trigger| The user wishes to login the app by using their username or scanning their QR code |
-|Precondition| A username is own |
+|Precondition| A account is user's own account |
 |Postcondition| None |
 |Basic Flow|  1.  The user login on the previous machines by using their username <br/> 2. The user choose new machine, they need to scan the previous machines QR code as security detection|
 |Exception| None|
