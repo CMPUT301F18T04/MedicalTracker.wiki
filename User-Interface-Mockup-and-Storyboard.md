@@ -4,4 +4,4 @@
 Click [here](https://github.com/CMPUT301F18T04/MedicalTracker/blob/master/doc/UI.svg) to view the detail of MockUp
 
 # Storyboard
-![](https://github.com/CMPUT301F18T04/MedicalTracker/blob/master/doc/storyBoard.png)
+![](https://github.com/CMPUT301F18T04/MedicalTracker/blob/master/doc/StoryBoard.png)
