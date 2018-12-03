@@ -22,6 +22,8 @@
 Omneya Kandil and Rasha Abd El Aziz (2017), “Developing a Business Model to Help SMEs Implement an Effective Supply Chain using Unified Modeling Language" , Journal of Supply Chain and Customer Relationship Management, Vol. 2017 (2017), Article ID 291331, DOI: 10.5171/2017. 291331. <br/>
 Accessed on 19/10/2018
 <br/>
+* Icons
+<br/>http://www.iconfont.cn/ Accessed on 24/11/2018
 
 **Code Resources:**
 <br/>
@@ -85,6 +87,3 @@ Accessed on 19/10/2018
 
 * Obtain Device ID
 <br/>https://blog.csdn.net/a360940265a/article/details/79907844 Accessed on 24/11/2018
-
-* Icons
-<br/>http://www.iconfont.cn/ Accessed on 24/11/2018
