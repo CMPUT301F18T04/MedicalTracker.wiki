@@ -28,3 +28,13 @@ Everyone joins this organization.
 |Xinyang Li|Update UML, UI Mock-up, storyboard, finished information page.|
 |Zhonghao Lu|Finished patient page.|
 |Qiaoyan Zhang|Finished patient page.|
+
+## Project Part 5
+| Team Member  | Contributions  |
+|:-------|:------------|
+|Jingyuan Ma|Unit tests, Slideshow, Doctor activities, Model classes, ElasticSearch, UML, Offline, QR-code.|
+|Devin Dai|Doctor/Patient page, French translation, UI cosmetics, Use cases.|
+|Yuan Wang|Login page, register page and setting page, Language translations.|
+|Xinyang Li|Update UML, UI Mock-up, storyboard, finished information page, Promotion video.|
+|Zhonghao Lu|Google map, Geo-location, Dates used through the App.|
+|Qiaoyan Zhang|Marking photos, Google map, Geo-location, Dates used through the App.|
