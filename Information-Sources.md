@@ -85,3 +85,6 @@ Accessed on 19/10/2018
 
 * Obtain Device ID
 <br/>https://blog.csdn.net/a360940265a/article/details/79907844 Accessed on 24/11/2018
+
+* Icons
+<br/>http://www.iconfont.cn/ Accessed on 24/11/2018
