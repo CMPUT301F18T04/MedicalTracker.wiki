@@ -23,7 +23,7 @@
 |Photo| An image that the user chooses to upload to the App to indicate a health problem.|
 |Problem| A collection of a patient's record.|
 |Profile| User's profile contains something that allows the user to modify. |
-|QR Code| A QR Code is unique for a user. A QR Code is used to log in with a new device or to assign a patient. |
+|QR Code| A QR Code is unique for a user. A QR Code is used to log in with a new device or to assign a patient to a care provider. |
 |Record| A record contains tracking details of a problem.|
 |Register Page| The page that is used to register a new account.    |
 |Setting Page| The page that is for changing the language and password.  |
