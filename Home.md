@@ -28,6 +28,7 @@
 * [Glossary](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Glossary)
 * [Information Sources](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Information-Sources)
 * [License](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/License)
+* [Video](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Promotional-Video)
 <br/>
 
 
