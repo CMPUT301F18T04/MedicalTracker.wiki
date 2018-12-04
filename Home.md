@@ -1,7 +1,7 @@
 * Welcome to the MedicalTracker wiki!
 * This home page will be updated as the the project progresses
-<br/>
 * [Video](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Promotional-Video)
+<br/>
 
 **Team Members:** 
 <br/>
