@@ -1,7 +1,7 @@
 * Welcome to the MedicalTracker wiki!
 * This home page will be updated as the the project progresses
 <br/>
-
+* [Video](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Promotional-Video)
 **Team Members:** 
 <br/>
 * Annabelle Zhang - Qiaoyan Z
@@ -28,7 +28,6 @@
 * [Glossary](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Glossary)
 * [Information Sources](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Information-Sources)
 * [License](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/License)
-* [Video](https://github.com/CMPUT301F18T04/MedicalTracker/wiki/Promotional-Video)
 <br/>
 
 
